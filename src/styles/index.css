@@ -23,4 +23,5 @@
 @import './vendor/sonder-embeds.css' layer(vendor);
 @import './tokens.css' layer(tokens);
 @import './pages/home.css' layer(pages);
+@import './pages/gallery.css' layer(pages);
 @import './overrides.css' layer(overrides);

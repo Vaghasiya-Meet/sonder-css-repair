@@ -1354,7 +1354,7 @@ export const GalleryPage: React.FC = () => {
   );
 
   return (
-    <section data-wall="true" className="u-section u-min-height-screen">
+    <section data-wall="true" className="u-section u-min-height-screen page-gallery">
       <div ref={rootRef} data-gx="" aria-labelledby="gx-title" className="gx">
         <div data-gx-field="" aria-label="Tattoos" role="list" className="gx_field" />
         <div aria-hidden="true" className="gx_fade is-top" />

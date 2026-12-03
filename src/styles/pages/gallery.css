@@ -1,0 +1,196 @@
+/* ============================================================================
+   Gallery page — /tattoo-gallery (GalleryPage)
+   ----------------------------------------------------------------------------
+   Owned by the Gallery page. Extracted from the frozen vendor port
+   (src/styles/vendor/sonder-embeds.css) in css-repair/02-gallery.
+
+   This is the canvas gallery: the drifting tile field, the filter sentence,
+   the popovers, the pointer label and the detail panel. It is fully page
+   scoped below .page-gallery (root class added in GalleryPage.tsx).
+
+   A few deliberate exceptions stay unscoped, because their elements are not
+   inside the page root:
+     - html.gx-pre body > *  — the script puts gx-pre on <html> before paint
+     - html:has([data-gx]) / body:has([data-gx]) — page lock + night canvas
+     - .gx_loader / .gx_loader_logo — appended to <body> for the intro
+   Move them back under .page-gallery and the intro/scroll lock breaks.
+
+   Imported as @import './pages/gallery.css' layer(pages) from index.css, so it
+   wins over vendor but stays below overrides.
+   ========================================================================== */
+
+/* Gallery (Canvas) — custom CSS for what Webflow can't express natively:
+   :has() page lock, script-driven state classes, attribute states, colour mixes, pseudo-elements, landscape media. */
+
+html.gx-pre body > *{visibility:hidden}
+
+@media (prefers-reduced-motion: reduce){html.gx-pre body > *{visibility:visible}}
+
+html:has([data-gx]),
+body:has([data-gx]){overflow:hidden;height:100%;overscroll-behavior:none;color-scheme:dark}
+
+/* the body can't take a class from here; .gx itself carries Theme: Night mode natively */
+
+body:has([data-gx]){background-color:var(--_swatch---primary--primary-900)}
+
+.page-gallery [data-gx] [hidden]{display:none}
+
+/* values the script reads or writes */
+
+/* site margin + gutter (Lumos) drive the detail grid (rules further down; the script reads the same vars) */
+
+.page-gallery .gx{--gx-margin:var(--site--margin);--gx-gutter:var(--site--gutter);--gx-s:1}
+
+.page-gallery .gx img{-webkit-user-drag:none}
+
+/* tiles: speed scale (--gx-s) and hover state, both set by the script */
+
+.page-gallery .gx_tile_frame{scale:var(--gx-s);background-color:color-mix(in srgb,var(--_swatch---primary--primary-500) 25%,var(--_swatch---primary--primary-900))}
+
+.page-gallery .gx_tile_img{scale:calc(1.1 + (1 - var(--gx-s)) * 1.6 + var(--gx-h, 0) * .05)}
+
+.page-gallery .gx_tile.is-hover{--gx-h:1}
+
+.page-gallery .gx.is-hovering .gx_tile:not(.is-hover) .gx_tile_frame{opacity:.42;filter:grayscale(.35)}
+
+.page-gallery .gx_tile_btn:focus-visible{outline:2px solid var(--_theme---headings);outline-offset:4px}
+
+/* tints */
+
+.page-gallery .gx_fade.is-top{background-image:linear-gradient(180deg,color-mix(in srgb,var(--_theme---background) 85%,transparent),transparent)}
+
+.page-gallery .gx_fade.is-bottom{background-image:linear-gradient(0deg,color-mix(in srgb,var(--_theme---background) 94%,transparent) 0%,color-mix(in srgb,var(--_theme---background) 60%,transparent) 45%,transparent)}
+
+.page-gallery .gx_detail_row{border-top:1px solid color-mix(in srgb,var(--_theme---body-primary) 22%,transparent)}
+
+.page-gallery .gx_detail_row:last-child{border-bottom:1px solid color-mix(in srgb,var(--_theme---body-primary) 22%,transparent)}
+
+/* filter caption: underline, chevron turn, "of 78" tint */
+
+.page-gallery .gx_pick_label{background-image:linear-gradient(color-mix(in srgb,currentColor 35%,transparent),color-mix(in srgb,currentColor 35%,transparent))}
+
+.page-gallery .gx_pick_btn:hover .gx_pick_label,
+.page-gallery .gx_pick_btn[aria-expanded=true] .gx_pick_label{background-size:100% 2px}
+
+.page-gallery .gx_pick_btn:focus-visible{outline:2px solid var(--_theme---headings);outline-offset:4px;border-radius:2px}
+
+.page-gallery .gx_pick_btn[aria-expanded=true] .gx_pick_icon{transform:translate(0,.05em) rotate(-135deg)}
+
+.page-gallery .gx_pick[data-active] .gx_pick_icon{display:none}
+
+.page-gallery .gx_total{color:color-mix(in srgb,currentColor 60%,transparent)}
+
+/* the x on each chosen word (clears just that part) */
+
+.page-gallery .gx_pick_clear{background-color:color-mix(in srgb,currentColor 14%,transparent)}
+
+.page-gallery .gx_pick_clear::after{content:"";position:absolute;inset:-.6em}
+
+.page-gallery .gx_pick_clear:hover{background-color:color-mix(in srgb,currentColor 26%,transparent);transform:rotate(90deg)}
+
+.page-gallery .gx_pick_clear:focus-visible{outline:2px solid var(--_theme---headings);outline-offset:2px}
+
+/* count roll: the incoming number (made by the script) sits on top of the old one in the clipped slot */
+
+.page-gallery .gx_n_next{position:absolute;left:0;top:0}
+
+/* filter lists: equal rows; "All three artists" stacks all three faces */
+
+.page-gallery .gx_pop{box-shadow:0 1.5rem 3rem -1rem color-mix(in srgb,black 70%,transparent)}
+
+.page-gallery .gx_opt{--gx-row-bg:var(--_swatch---secondary--secondary-100)}
+
+.page-gallery .gx_opt[aria-pressed=true]{--gx-row-bg:var(--_swatch---primary--primary-700)}
+
+.page-gallery .gx_opt_avatar{box-shadow:0 0 0 2px var(--gx-row-bg)}
+
+.page-gallery .gx_pop[data-pop=a] .gx_opt_name > .gx_opt_avatar{margin-right:.9rem}
+
+.page-gallery .gx_opt_stack{display:flex;flex-shrink:0}
+
+.page-gallery .gx_opt_stack .gx_opt_avatar + .gx_opt_avatar{margin-left:-1.3rem}
+
+.page-gallery .gx_opt:hover,
+.page-gallery .gx_opt:focus-visible{background-color:color-mix(in srgb,var(--_swatch---primary--primary-700) 10%,transparent)}
+
+.page-gallery .gx_opt:focus-visible{outline:2px solid var(--_swatch---primary--primary-700);outline-offset:-2px}
+
+.page-gallery .gx_opt[aria-pressed=true]{background-color:var(--_swatch---primary--primary-700);color:var(--_swatch---secondary--secondary-100)}
+
+.page-gallery .gx_opt[disabled]{opacity:.35;cursor:default;background-color:transparent}
+
+/* cursor label: mouse only; .is-on / .is-flip set by the script */
+
+@media (hover:hover) and (pointer:fine){.page-gallery .gx_cursor{display:block}}
+
+.page-gallery .gx_cursor.is-on .gx_cursor_pill{clip-path:inset(0 0 0 0 round 999px)}
+
+.page-gallery .gx_cursor.is-flip .gx_cursor_pill{left:auto;right:18px}
+
+.page-gallery .gx_cursor_title:empty{display:none}
+
+/* detail view */
+
+.page-gallery .gx_detail[aria-hidden=false]{pointer-events:auto}
+
+.page-gallery .gx_detail_img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none;scale:none;transition:none}
+
+/* intro loader (made by the script, lives for ~1.5s) */
+
+.gx_loader{position:fixed;inset:0;z-index:9990;background-color:var(--_swatch---primary--primary-900);pointer-events:none}
+
+.gx_loader_logo{position:fixed !important;z-index:9991;margin:0 !important;pointer-events:none;transform-origin:50% 50%}
+
+/* the ghost lives in body, outside the dark nav, so give it the dark-nav logo colour (blush) */
+
+.gx_loader_logo.gx_loader_logo{color:var(--_swatch---secondary--secondary-100)}
+
+.gx_loader_logo.gx_loader_logo path{fill:currentColor;transition:none}
+
+/* components inside the gallery: the Arrow prop isn't wired to the icon yet */
+
+.page-gallery .gx_detail_close .button_small_icon,
+.page-gallery .gx_detail_more .button_link_icon,
+.page-gallery .gx_detail_step .button_link_icon{display:none}
+
+@media (prefers-reduced-motion: reduce){.page-gallery .gx_pick_clear,
+.page-gallery .gx_pick_icon,
+.page-gallery .gx_pick_label{transition:none}.page-gallery .gx_pick_clear:hover{transform:none}}
+
+/* detail on the Lumos 12-col grid (the MCP can't store calc() with variables on a class):
+   panel = last 5 columns (4 from 1280), top clears the 74px nav by one gutter; right/bottom = site margin on the class.
+   The script sizes the image from the same numbers (fitBox). Landscape below overrides. */
+
+@media (min-width:768px){
+  .page-gallery .gx{--gx-col:calc((100vw - 2 * var(--gx-margin) - 11 * var(--gx-gutter)) / 12)}
+  .page-gallery .gx_detail_panel{top:calc(74px + var(--gx-gutter));width:calc(var(--gx-col) * 5 + var(--gx-gutter) * 4)}
+}
+
+@media (min-width:1280px){.page-gallery .gx_detail_panel{width:calc(var(--gx-col) * 4 + var(--gx-gutter) * 3)}}
+
+/* phones (Designer holds the rest on Mobile Landscape) */
+
+@media (max-width:767px){
+  .page-gallery .gx{--gx-margin:1rem}
+  .page-gallery .gx_cta .button_main_wrap{width:100%}
+  .page-gallery .gx_cta .button_main_text{white-space:nowrap}
+}
+
+/* phone landscape: height-based, no Webflow breakpoint for it */
+
+@media (max-height:500px) and (orientation:landscape){
+  .page-gallery .gx{--gx-margin:1rem}
+  .page-gallery .gx_bar{left:1rem;right:1rem;bottom:.5rem;align-items:center}
+  .page-gallery .gx_sentence{font-size:1.15rem;flex-wrap:nowrap}
+  .page-gallery .gx_pick_clear{font-size:.85em;margin-left:.4em}
+  .page-gallery .gx_pop{bottom:calc(100% + 1rem);max-height:70svh;overflow:auto;min-width:14rem}
+  .page-gallery .gx_fade.is-bottom{height:8rem}
+  .page-gallery .gx_cta{zoom:.8}
+  .page-gallery .gx_cta .button_main_wrap{width:auto}
+  .page-gallery .gx_fade.is-top{display:none}
+  .page-gallery .gx_detail{z-index:1001}
+  .page-gallery .gx_detail_panel{top:1rem;bottom:1rem;left:auto;right:var(--gx-margin);width:44vw;padding:0;max-height:none;border-radius:0;overflow:auto;background-color:transparent}
+  .page-gallery .gx_detail_title{font-size:1.8rem;margin-bottom:.75rem}
+  .page-gallery .gx_detail_row{padding:.45rem 0}
+  .page-gallery .gx_detail_top{margin-bottom:.75rem}
+}
