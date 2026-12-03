@@ -1,7 +1,6 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import './styles/lumos-foundation.css';
-import './styles/sonder-embeds.css';
+import './styles/index.css';
 import './lib/gsapSetup';
 import { App } from './App';
 

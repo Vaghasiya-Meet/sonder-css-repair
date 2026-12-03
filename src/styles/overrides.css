@@ -1,0 +1,25 @@
+/* ============================================================================
+   Sonder Tattoo London — Human-owned overrides
+   ----------------------------------------------------------------------------
+   Imported by src/styles/index.css into @layer overrides.
+
+   Use this file ONLY for small, intentional corrections that must win over the
+   frozen vendor port but are not owned by one page. Examples:
+     - a one-line bug fix in a shared Webflow rule
+     - a cross-page accessibility fix (focus ring, reduced motion)
+     - a temporary patch while a page module is being prepared
+
+   Rules for this file:
+     1. Keep every override small and commented with the reason + date.
+     2. Prefer a page module when the change only affects one page.
+     3. Avoid !important. If vendor CSS forces it, write
+        `!important` with a comment explaining which vendor declaration wins.
+     4. Do not move vendor rules here wholesale; migrate page rules into the
+        owning page module instead.
+
+   Because this layer is declared *before* the final unlayered page modules,
+   a page module will still beat an override in a direct conflict. That is
+   intentional: page ownership is stronger than a global patch.
+   ========================================================================== */
+
+/* No overrides yet. Add them below, one commented block at a time. */
