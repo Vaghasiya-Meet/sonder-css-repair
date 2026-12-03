@@ -1464,7 +1464,6 @@ html:not(.wf-design-mode) .nav_component .nav_dropdown_component > .w-dropdown-l
      each photo. Both terms are vw, so the relationship holds below 1440;
      the rem cap stops the photos outgrowing the panel above it. */
 
-  .intro-images .intro_img { width: 19vw; max-width: 17.125rem; }
 
   /* THE FOUR POSITIONS. Percentages resolve against the SECTION (the
      green panel, clip-path inset(18px round 16px)), not
@@ -1477,10 +1476,6 @@ html:not(.wf-design-mode) .nav_component .nav_dropdown_component > .w-dropdown-l
      at 4.5% so each stands at least 22px clear of the words. is-1 is
      above the type and keeps its place. */
 
-  .intro_img.is-1 { top: 10.5%;  left: 6.5%; }
-  .intro_img.is-2 { top: 8.5%;   right: 4.5%; }
-  .intro_img.is-3 { bottom: 21%; left: 4.5%; }
-  .intro_img.is-4 { bottom: 12%; right: 4.5%; }
 
   /* FIT TO WINDOW — so all four photos can be on screen at once below
      the 74px fixed nav. At rest they span 79.5% of the section
@@ -1498,10 +1493,6 @@ html:not(.wf-design-mode) .nav_component .nav_dropdown_component > .w-dropdown-l
      or bottom percentages above change, 0.1289 = (1 ÷ span − 1) ÷ 2
      and 2.516 = 4 ÷ (2 × span) must change with them. */
 
-  .u-section:has(> .u-background-slot > .intro-images) {
-    padding-top: min(var(--_spacing---section-space--large), calc((100svh - var(--nav--height)) * 0.1289 + var(--site--margin-small) - 2.516vw));
-    padding-bottom: min(var(--_spacing---section-space--large), calc((100svh - var(--nav--height)) * 0.1289 + var(--site--margin-small) - 2.516vw));
-  }
 
   /* MEASURE, POSITION AND WEIGHT — the heading is a Typography Plain
      instance.
@@ -1540,188 +1531,50 @@ html:not(.wf-design-mode) .nav_component .nav_dropdown_component > .w-dropdown-l
    overflow:hidden and a 16px radius, so inset:0 is clipped to the
    rounded box. */
 
-.intro-images .intro_img::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: #1B3326;
-  opacity: .33;
-  mix-blend-mode: multiply;
-  pointer-events: none;
-}
 
 /* --- Source: / --- */
-@property --ink { syntax:'<number>'; inherits:true;  initial-value:0 }
-@property --u   { syntax:'<number>'; inherits:false; initial-value:0 }
 
-[data-section="values"]{ --values-ink-on:#00200E; --values-ink-off:#224330; }
-
-.values_ch{
-  display:inline-block;
-  --cf: clamp(0, calc((var(--ink) - 0.45 * var(--u)) / 0.55), 1);
-  opacity: calc(0.15 + 0.85 * var(--cf));
-  color: color-mix(in oklab, var(--values-ink-off), var(--values-ink-on) calc(var(--cf) * 100%));
-}
-
-[data-values-picker] .values_image,
-[data-values-picker] .values_statement{ visibility:hidden; }
 
 /* phone landscape (<=500px tall): tattoos sized to height and tucked under the 74px nav */
-@media (orientation:landscape) and (max-height:500px){
-  .values_image{ width:min(16vw,17svh); }
-  .values_image.is-top-left,
-  .values_image.is-top-right{ top:calc(4.625rem + 2svh); }
-}
 
 /* --- Source: / --- */
 /* §5 Meet the Artists: only what the Designer can't hold (JS vars, var() inside min/calc, component internals, hover, :nth-child) */
-.stacking-cards__item::after{content:"";position:absolute;inset:0;border-radius:inherit;background:#0b120e;opacity:var(--card-dim,0);pointer-events:none;z-index:5}
-.stacking-cards__item .artist_card_name{font-size:min(var(--_typography---font-size--display1),15vw);overflow-clip-margin:.12em}
 .artist_card_name>span{display:inline-block}
 .artist_card_name .u-color-faded{color:rgb(230 233 231/.5)}
-section:has(.stacking-cards__list) .marquee-advanced .u-heading{font-style:italic;color:#9e5663;line-height:.8;letter-spacing:-.03em}
 /* header row (Layout + Typography components) */
-.stacking-cards__item .u-layout-wrapper{width:100%}
-.stacking-cards__item .u-layout{display:flex;justify-content:space-between;align-items:center;gap:1rem}
-.stacking-cards__item .u-layout-wrapper p.u-text{font-family:Ppneuemontreal,sans-serif;font-weight:600;font-size:var(--_typography---font-size--label-main);line-height:1;text-transform:uppercase;margin:0}
 /* style tags */
-.stacking-cards__item .collection-list{flex-wrap:wrap;justify-content:center;gap:.5rem 1rem}
-.stacking-cards__item .collection-item{gap:1rem}
-.stacking-cards__item .collection-item p.u-text{text-transform:none;font-style:italic;font-weight:700;font-size:var(--_typography---font-size--h5);line-height:1}
-.stacking-cards__item .collection-item .u-circle{width:4px;background:currentColor}
-.stacking-cards__item .collection-item:last-child .u-circle{display:none}
 /* bio left, quote right, both clear of the portrait (portrait width = card height x .48596) */
-.stacking-cards__item .artist_card_text>.u-text{max-width:none}
-.stacking-cards__item .artist_card_text>.u-text:first-child{width:min(21.75rem,calc((100% - max(100svh,40rem)*.48596)/2 - 2rem));font-size:var(--_typography---font-size--text-large);line-height:1.2}
-.stacking-cards__item .artist_card_text>.u-text:last-child{width:min(24.875rem,calc((100% - max(100svh,40rem)*.48596)/2 - 2rem));text-align:right;font-family:Menobanner,serif;font-weight:700;font-size:min(var(--_typography---font-size--h4),2.25vw);line-height:1.2}
-.stacking-cards__item .artist_card_text p{margin:0;max-width:none;font:inherit;letter-spacing:inherit}
-.artist_quote_hang{margin-left:-.42em}
-@media (max-width:991px){
-  .stacking-cards__item .stacking-cards__item-img{margin-top:calc(min(var(--_typography---font-size--display1),15vw)*-.45)}
-  .stacking-cards__item .artist_card_text{margin-inline:calc(var(--site--margin)*-1);background:color-mix(in srgb,#0b120e 18%,transparent)}
-  .stacking-cards__item .artist_card_text>.u-text:first-child,.stacking-cards__item .artist_card_text>.u-text:last-child{width:auto;max-width:34rem}
-  .stacking-cards__item .artist_card_text>.u-text:last-child{font-size:var(--_typography---font-size--h4)}
-  .artist_quote_hang{margin-left:0}
-}
-@media (max-width:767px){
-  .stacking-cards__item .artist_card_text>.u-text:last-child{text-align:left}
-}
 /* artist tiles = Tarot Card component as a tarot "Spread" (scoped to .artist_tile; the loader is untouched).
    Plate face: duotone portrait + line screen over the tattoo flash; .is-inked (hover, focus, or centred on touch)
    floods the card with ink and colours the portrait. Layout lives on the classes; angles come from the script below. */
-.artist_list_item{rotate:var(--r,var(--r0,0deg));translate:var(--x,0) var(--y,var(--y0,0))}
-.artist_tile .tarot_card{position:relative;container-type:inline-size;clip-path:inset(0 round 1rem)}
 /* ink stroke (same path, curves and timings as the /tattoo-artists frames): one brush line in the artist colour
    snakes up the card and thickens until it fills it. Svg injected by the script; width in svg units, so any card size fills. */
 @property --ai-len{syntax:"<number>";initial-value:0;inherits:false}
 @property --ai-w{syntax:"<length>";initial-value:0px;inherits:true}
-.artist_tile .tile_stroke{position:absolute;inset:0;z-index:0;display:block;width:100%;height:100%;pointer-events:none;color:var(--artist-c,#203228);--ai-len:0;--ai-w:0px;stroke-dasharray:var(--ai-len) 100;transition:--ai-len .9s cubic-bezier(.22,.85,.3,1),--ai-w .9s linear}
-.artist_tile .tile_stroke path{stroke-width:var(--ai-w)}
-.artist_tile.is-inked .tile_stroke{--ai-len:100;--ai-w:760px;transition-duration:1.8s,1.4s}
-.artist_tile .tarot_card_inner{position:relative;z-index:1;flex-direction:column;transition:border-color 620ms cubic-bezier(.22,.85,.3,1),color 620ms cubic-bezier(.22,.85,.3,1)}
-.artist_tile .tarot_card_inner::after{content:"";position:absolute;inset:.25rem;border:1px solid rgb(53 83 66/.28);border-radius:.125rem;pointer-events:none;transition:border-color 620ms cubic-bezier(.22,.85,.3,1)}
-.artist_tile .tarot_card_inner::before{content:attr(data-num);position:absolute;top:.85rem;left:.9rem;font-family:Menobanner,serif;font-style:italic;font-weight:700;font-size:1.125rem;line-height:1}
-.artist_tile .testimonial_title::before{content:"Tattoo Artist";position:absolute;top:.95rem;right:.9rem;font-family:Ppneuemontreal,sans-serif;font-weight:600;font-size:.6875rem;line-height:1;letter-spacing:.09em;text-transform:uppercase;opacity:.75}
-.artist_tile .tarot_card_img{position:relative;width:100%;height:auto;aspect-ratio:auto;flex:1 1 0;min-height:0;margin-top:2rem;overflow:clip}
-.artist_tile .tarot_card_img::before{content:"";position:absolute;left:8.5%;top:5%;width:83%;aspect-ratio:2480/3508;background:no-repeat 50% 0/contain;opacity:.26;pointer-events:none;transition:opacity 620ms cubic-bezier(.22,.85,.3,1),filter 620ms cubic-bezier(.22,.85,.3,1),scale 1100ms cubic-bezier(.625,.05,0,1)}
 /* ornaments load only once the spread is near (.is-near from the script) */
-.artist_list.is-near .artist_tile .tarot_card_img::before{background-image:url(/assets/images/6ae60b5402ce7994f1df89bc_artist-tile-ornament-alex-440.avif)}
-.artist_list.is-near .artist_list_item:nth-child(even) .artist_tile .tarot_card_img::before{background-image:url(/assets/images/6ae60b5402ce7994f1df89d2_artist-tile-ornament-nick-440.avif)}
 /* no portrait in the CMS yet: show the ornament alone */
-.artist_tile.is-noimg .u-image-wrapper{display:none}
-.artist_tile .tarot_card_img .u-image-wrapper{position:absolute;left:0;right:0;bottom:0;height:94%;aspect-ratio:auto}
-.artist_tile .tarot_card_img .u-image{object-fit:contain;object-position:50% 100%;transform:scaleX(-1);filter:url(#sonder-plate)}
 /* line screen (masked to the portrait) and the colour photo that inks in; --src is set by the script */
-.artist_tile .u-image-wrapper::before,.artist_tile .u-image-wrapper::after{content:"";position:absolute;inset:0;transform:scaleX(-1);pointer-events:none}
-.artist_tile .u-image-wrapper::before{z-index:1;background:repeating-linear-gradient(0deg,rgb(230 233 231/.28) 0 1px,transparent 1px 3px);-webkit-mask:var(--src) no-repeat 50% 100%/contain;mask:var(--src) no-repeat 50% 100%/contain;transition:opacity 620ms cubic-bezier(.22,.85,.3,1)}
-.artist_tile .u-image-wrapper::after{z-index:2;background:var(--src) no-repeat 50% 100%/contain;clip-path:inset(100% 0 0 0);transition:clip-path 520ms cubic-bezier(.5,0,.75,0)}
-.artist_tile .testimonial_title{display:grid;grid-template:"name" auto "meta" auto/minmax(0,1fr);justify-content:stretch;justify-items:center;row-gap:.4rem;padding-block:1rem 1.1rem;transition:border-color 620ms cubic-bezier(.22,.85,.3,1)}
-.artist_tile .testimonial_title .u-text{grid-area:name;justify-self:stretch;justify-content:center;text-align:center;font-size:clamp(1.5rem,10.5cqi,2.75rem);line-height:1;letter-spacing:-.03em;white-space:nowrap;color:inherit}
-.artist_tile .tarot_card_meta{grid-area:meta;color:inherit;opacity:.8;transition:opacity 620ms cubic-bezier(.22,.85,.3,1),translate 620ms cubic-bezier(.22,.85,.3,1)}
-.artist_tile .testimonial_title::after{content:"View portfolio";grid-area:meta;display:block;height:1.171875rem;font-family:Ppneuemontreal,sans-serif;font-weight:600;font-size:.75rem;line-height:1.171875rem;letter-spacing:.09em;text-transform:uppercase;opacity:0;translate:0 .4rem;transition:opacity 620ms cubic-bezier(.22,.85,.3,1),translate 620ms cubic-bezier(.22,.85,.3,1)}
 /* inked */
-.artist_tile.is-inked .u-image-wrapper::after{clip-path:inset(0 0 0 0)}
-.artist_tile.is-inked .u-image-wrapper::before{opacity:0}
-.artist_tile.is-inked .tarot_card_img::before{filter:invert(1) brightness(1.6);opacity:.22;scale:1.04}
-.artist_tile.is-inked .tarot_card_inner{color:#fff;border-color:rgb(255 255 255/.55)}
-.artist_tile.is-inked .tarot_card_inner::after{border-color:rgb(255 255 255/.25)}
-.artist_tile.is-inked .testimonial_title{border-top-color:rgb(255 255 255/.55)}
-.artist_tile.is-inked .testimonial_title::after{opacity:1;translate:0 0}
-.artist_tile.is-inked .tarot_card_meta{opacity:0;translate:0 -.4rem}
 /* ink = the artist's CMS BG Colour: bound on .artist_tile as an inline background (Designer), copied to --artist-c by the script; the tile itself stays clear */
-.artist_tile{background-color:transparent!important}
-.artist_tile.is-inked{box-shadow:0 1.75rem 2.5rem -1.75rem color-mix(in srgb,var(--artist-c,#203228) 70%,transparent)}
 /* timing matched to the stroke (measured: name covered .15-.3s, portrait .3-.46s, "Tattoo Artist" .5-.6s, numeral .7s,
    whole card .62s; out: top clears at .14s, name at .42-.52s). Each piece has its own colour and timing, so nothing
    turns white on paper or stays dark on ink. Base = the way out, .is-inked = the way in. */
-.artist_tile .tarot_card_inner{transition:border-color .2s linear .1s}
-.artist_tile .tarot_card_inner::after{transition:border-color .2s linear .1s}
-.artist_tile .tarot_card_inner::before{color:#203228;transition:color .08s linear .06s}
-.artist_tile .testimonial_title::before{color:#203228;transition:color .08s linear .1s}
-.artist_tile .testimonial_title{transition:border-color .14s linear .4s}
-.artist_tile .testimonial_title .u-text{color:#203228;transition:color .14s linear .4s}
-.artist_tile .tarot_card_meta{color:#203228;transition:color .14s linear .4s,opacity .3s linear .46s,translate .45s cubic-bezier(.22,.85,.3,1) .46s}
-.artist_tile .testimonial_title::after{color:#fff;transition:opacity .18s linear,translate .3s linear}
-.artist_tile .u-image-wrapper::after{transition:clip-path .36s cubic-bezier(.5,0,.75,0) .04s}
-.artist_tile .tarot_card_img::before{transition:opacity .28s linear .1s,filter .28s linear .1s,scale .9s cubic-bezier(.625,.05,0,1)}
-.artist_tile.is-inked .tarot_card_inner{transition:border-color .3s linear .32s}
-.artist_tile.is-inked .tarot_card_inner::after{transition:border-color .3s linear .32s}
-.artist_tile.is-inked .tarot_card_inner::before{color:#fff;transition:color .14s linear .64s}
-.artist_tile.is-inked .testimonial_title::before{color:#fff;transition:color .12s linear .44s}
-.artist_tile.is-inked .testimonial_title{transition:border-color .2s linear .12s}
-.artist_tile.is-inked .testimonial_title .u-text{color:#fff;transition:color .12s linear .06s}
-.artist_tile.is-inked .tarot_card_meta{color:#fff;transition:color .12s linear .06s,opacity .2s linear .1s,translate .4s cubic-bezier(.22,.85,.3,1) .1s}
-.artist_tile.is-inked .testimonial_title::after{transition:opacity .35s linear .24s,translate .55s cubic-bezier(.22,.85,.3,1) .24s}
-.artist_tile.is-inked .u-image-wrapper::after{transition:clip-path .55s cubic-bezier(.22,.85,.3,1) .18s}
-.artist_tile.is-inked .tarot_card_img::before{transition:opacity .3s linear .22s,filter .3s linear .22s,scale 1.1s cubic-bezier(.625,.05,0,1) .1s}
-.artist_tile:focus-visible{outline:2px solid #355342;outline-offset:4px;border-radius:1rem}
 /* desktop spread: hovered card straightens and lifts, neighbours make room */
 @media (min-width:992px){
-  .artist_list_item{transition:rotate 900ms cubic-bezier(.625,.05,0,1),translate 900ms cubic-bezier(.625,.05,0,1)}
-  .artist_list_item:has(.is-inked){--r:0deg;--y:-1.5rem;z-index:5}
-  .artist_list_item:has(~ .artist_list_item .is-inked){--x:-3.5rem}
-  .artist_list_item:has(.is-inked) ~ .artist_list_item{--x:3.5rem}
-  .artist_list_item:not(:has(.is-inked)) .artist_tile{box-shadow:0 1.5rem 2rem -1.5rem rgb(32 50 40/.35)}
   /* the lifted card keeps a wider hit area so a pointer near its edge doesn't drop it and re-lift it */
-  .artist_tile{position:relative}
-  .artist_tile.is-inked::after{content:"";position:absolute;inset:-1rem -1rem -2.75rem}
 }
 /* below 992px: two-up grid (columns live on .artist_list); the card crossing the middle of the screen inks.
    An odd last card sits centred; type scales with the smaller card. */
-@media (max-width:991px){
-  .artist_list_item:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - .375rem)}
-  .artist_tile .tarot_card_inner::before{top:.6rem;left:.65rem;font-size:clamp(1rem,6cqi,1.125rem)}
-  .artist_tile .testimonial_title::before{top:.7rem;right:.65rem;font-size:clamp(.5625rem,3.6cqi,.6875rem)}
-  .artist_tile .tarot_card_img{margin-top:1.6rem}
-  .artist_tile .testimonial_title{padding-block:.6rem .7rem;row-gap:.25rem}
-  .artist_tile .testimonial_title .u-text{font-size:12cqi}
-  .artist_tile .tarot_card_meta{font-size:6.5cqi}
-  .artist_tile .testimonial_title::after{font-size:.625rem}
-}
 /* iOS: keep every layer inside the card's rounded corners.
    overflow:hidden + border-radius leaks square corners once the card is in a composited layer,
    so the clip is restated as clip-path, which iOS honours. clip-path also clips the element's own
    box-shadow, so the lift shadow moved to .artist_tile - the link wrapper, which has the identical box. */
-.artist_tile{border-radius:1rem;transition:box-shadow 620ms cubic-bezier(.22,.85,.3,1)}
-.artist_tile .card_overlay_wrap{border-radius:inherit}
 /* intro: when the spread scrolls into view the cards are dealt from a pile below centre to their places.
    The script adds .is-deal (pre-state) only when motion is allowed, .is-dealt on view, and drops both once done. */
-.artist_list.is-deal:not(.is-dealt) .artist_list_item{rotate:calc(var(--i,0)*1.5deg - 2deg);translate:var(--dx,0px) 5rem;opacity:0;transition:none}
-.artist_list.is-deal.is-dealt .artist_list_item{transition:rotate 1100ms cubic-bezier(.625,.05,0,1) calc(var(--i,0)*90ms),translate 1100ms cubic-bezier(.625,.05,0,1) calc(var(--i,0)*90ms),opacity 300ms linear calc(var(--i,0)*90ms)}
-@media (prefers-reduced-motion:reduce){
-  .artist_list_item,.artist_tile .tarot_card_img::before,.artist_tile .testimonial_title::after,.artist_tile .tarot_card_meta{transition:none!important}
-  .artist_tile .tile_stroke{transition:none!important}
-  .artist_tile .tarot_card_inner,.artist_tile .tarot_card_inner::before,.artist_tile .tarot_card_inner::after,.artist_tile .testimonial_title,.artist_tile .testimonial_title::before,.artist_tile .testimonial_title .u-text{transition-delay:0s!important}
-  .artist_tile .u-image-wrapper::after{clip-path:none!important;opacity:0;transition:opacity 300ms linear!important}
-  .artist_tile.is-inked .u-image-wrapper::after{opacity:1}
-  .artist_tile.is-inked .tarot_card_img::before{scale:none}
-}
 
 /* --- Source: / --- */
 /* §5 contrast: the pink card's colour comes from the CMS (inline background), so it's matched here.
    Labels go pure white (4.6:1 on #b85568); the faded name part goes to 75% white (3.3:1, large text). Green card unchanged. */
-.stacking-cards__item[style*="b85568" i]{color:#fff}
-.stacking-cards__item[style*="b85568" i] .artist_card_name .u-color-faded{color:rgb(255 255 255/.75)}
 
 /* --- Source: / --- */
 /* Styles hover: one copy for the homepage list (.styles_wrap) and /tattoo-styles (.typo-scroll) */
@@ -1919,31 +1772,9 @@ section:has(.stacking-cards__list) .marquee-advanced .u-heading{font-style:itali
 
 /* --- Source: / --- */
 /* Home Teaser Tarot: only what the Designer can't hold. Card size lives in cqw (each .teaser-tarot_card is a size container). */
-.teaser-tarot_side .tarot_card{height:100%}
-.teaser-tarot_side .tarot_card_inner{min-height:0}
-.teaser-tarot_side .tarot_card_img{flex:1;min-height:0;height:auto;aspect-ratio:auto;width:84%;padding:8% 0}
-.teaser-tarot_side .tarot_card_img img{width:100%;height:100%;object-fit:contain;display:block}
-.teaser-tarot_side .testimonial_title{padding:5cqw 4cqw}
-.teaser-tarot_side .testimonial_title p{--_text-style---font-size:8.5cqw;font-size:8.5cqw;margin:0;white-space:nowrap}
 /* the Card Back component root is an unclassed div: pass the side's radius through it so backs round like fronts */
-.teaser-tarot_side>div{border-radius:inherit}
-.teaser-tarot_side .tarot-back_wrap,.teaser-tarot_side .tarot_card{border-radius:inherit}
 /* state classes added only by the script. They live here, not as Designer combos, because
    "Clean up unused styles" deletes combos that no element carries in the Designer */
-.teaser-tarot_pin.is-fit{grid-template-rows:auto auto auto;align-content:center;row-gap:clamp(1rem,3svh,2.25rem)}
-.teaser-tarot_pin.is-static{position:relative}
-.teaser-tarot_wrap.is-static{height:auto}
-.teaser-tarot_turn.is-live{cursor:pointer}
-.teaser-tarot_turn.is-live:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:var(--radius--main,1rem)}
-@media (hover:hover){.teaser-tarot_turn.is-live:hover{translate:0 -8%}}
-@media (max-width:767px){
-  .teaser-tarot_side .tarot_card{padding:.3rem}
-  .teaser-tarot_side .testimonial_title p{--_text-style---font-size:9.5cqw;font-size:9.5cqw}
-}
-@media (max-height:500px) and (orientation:landscape){
-  .teaser-tarot_pin{padding-top:4.75rem;padding-bottom:5.5rem}
-  .teaser-tarot_line{font-size:min(8vw,15svh)}
-}
 
 /* --- Source: / --- */
 /* Art of Love — what the Designer can't hold: card styles scoped to this section (Testimonial Card classes are shared), pseudo-elements, counters, nth-child 3+, svh caps, landscape */

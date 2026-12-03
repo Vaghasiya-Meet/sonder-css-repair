@@ -9,7 +9,7 @@
      base        reserved: element-level app baseline
      layout      reserved: shell, grid and page-layout primitives
      components  reserved: shared component-owned styles
-     pages       reserved: page-owned styles (non-module fallback)
+     pages       page-owned styles, one file per page (home.css is the first)
      overrides   human-owned patches for vendor CSS
 
    Any CSS Module or unlayered page stylesheet outranks every layer above,
@@ -22,4 +22,5 @@
 @import './vendor/lumos-foundation.css' layer(vendor);
 @import './vendor/sonder-embeds.css' layer(vendor);
 @import './tokens.css' layer(tokens);
+@import './pages/home.css' layer(pages);
 @import './overrides.css' layer(overrides);
