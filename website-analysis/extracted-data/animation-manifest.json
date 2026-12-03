@@ -1,0 +1,1091 @@
+{
+  "meta": {
+    "site": "https://www.sondertattoolondon.com/",
+    "total_documented_systems": 22,
+    "cdp_captured_web_css_animations_count": 18,
+    "slater_modules_loaded": [
+      {
+        "id": "62153",
+        "name": "lenis",
+        "prod_url": "https://assets.slater.app/slater/20480/62153.js?v=323815",
+        "prod_status": 200,
+        "prod_bytes": 3210,
+        "dev_url": "https://slater.app/20480/62153.js?v=191305",
+        "dev_status": 200,
+        "dev_bytes": 6842,
+        "dev_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62153_lenis.dev.js",
+        "prod_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62153_lenis.prod.js"
+      },
+      {
+        "id": "62359",
+        "name": "module_62359",
+        "prod_url": "https://assets.slater.app/slater/20480/62359.js?v=540742",
+        "prod_status": 200,
+        "prod_bytes": 1821,
+        "dev_url": "https://slater.app/20480/62359.js",
+        "dev_status": 200,
+        "dev_bytes": 4522,
+        "dev_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62359_module_62359.dev.js",
+        "prod_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62359_module_62359.prod.js"
+      },
+      {
+        "id": "62157",
+        "name": "module_62157",
+        "prod_url": "https://assets.slater.app/slater/20480/62157.js?v=951684",
+        "prod_status": 200,
+        "prod_bytes": 7069,
+        "dev_url": "https://slater.app/20480/62157.js",
+        "dev_status": 200,
+        "dev_bytes": 22210,
+        "dev_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62157_module_62157.dev.js",
+        "prod_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62157_module_62157.prod.js"
+      },
+      {
+        "id": "62156",
+        "name": "module_62156",
+        "prod_url": "https://assets.slater.app/slater/20480/62156.js?v=756639",
+        "prod_status": 200,
+        "prod_bytes": 1547,
+        "dev_url": "https://slater.app/20480/62156.js",
+        "dev_status": 200,
+        "dev_bytes": 6389,
+        "dev_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62156_module_62156.dev.js",
+        "prod_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62156_module_62156.prod.js"
+      },
+      {
+        "id": "64769",
+        "name": "reveal",
+        "prod_url": "https://assets.slater.app/slater/20480/64769.js?v=504662",
+        "prod_status": 200,
+        "prod_bytes": 1510,
+        "dev_url": "https://slater.app/20480/64769.js?v=667343",
+        "dev_status": 200,
+        "dev_bytes": 6478,
+        "dev_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\64769_reveal.dev.js",
+        "prod_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\64769_reveal.prod.js"
+      },
+      {
+        "id": "62152",
+        "name": "module_62152",
+        "prod_url": "https://assets.slater.app/slater/20480/62152.js?v=991284",
+        "prod_status": 200,
+        "prod_bytes": 8847,
+        "dev_url": "https://slater.app/20480/62152.js",
+        "dev_status": 200,
+        "dev_bytes": 16086,
+        "dev_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62152_module_62152.dev.js",
+        "prod_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62152_module_62152.prod.js"
+      },
+      {
+        "id": "62632",
+        "name": "module_62632",
+        "prod_url": "https://assets.slater.app/slater/20480/62632.js?v=500011",
+        "prod_status": 200,
+        "prod_bytes": 4999,
+        "dev_url": "https://slater.app/20480/62632.js",
+        "dev_status": 200,
+        "dev_bytes": 6378,
+        "dev_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62632_module_62632.dev.js",
+        "prod_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62632_module_62632.prod.js"
+      },
+      {
+        "id": "62634",
+        "name": "footer",
+        "prod_url": "https://assets.slater.app/slater/20480/62634.js?v=894446",
+        "prod_status": 200,
+        "prod_bytes": 509,
+        "dev_url": "https://slater.app/20480/62634.js?v=80376",
+        "dev_status": 200,
+        "dev_bytes": 920,
+        "dev_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62634_footer.dev.js",
+        "prod_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62634_footer.prod.js"
+      },
+      {
+        "id": "62636",
+        "name": "module_62636",
+        "prod_url": "https://assets.slater.app/slater/20480/62636.js?v=772807",
+        "prod_status": 200,
+        "prod_bytes": 1200,
+        "dev_url": "https://slater.app/20480/62636.js",
+        "dev_status": 200,
+        "dev_bytes": 3049,
+        "dev_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62636_module_62636.dev.js",
+        "prod_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62636_module_62636.prod.js"
+      },
+      {
+        "id": "62411",
+        "name": "module_62411",
+        "prod_url": "https://assets.slater.app/slater/20480/62411.js?v=570261",
+        "prod_status": 200,
+        "prod_bytes": 1664,
+        "dev_url": "https://slater.app/20480/62411.js",
+        "dev_status": 200,
+        "dev_bytes": 4554,
+        "dev_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62411_module_62411.dev.js",
+        "prod_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62411_module_62411.prod.js"
+      },
+      {
+        "id": "62577",
+        "name": "module_62577",
+        "prod_url": "https://assets.slater.app/slater/20480/62577.js?v=948468",
+        "prod_status": 200,
+        "prod_bytes": 2378,
+        "dev_url": "https://slater.app/20480/62577.js",
+        "dev_status": 200,
+        "dev_bytes": 4322,
+        "dev_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62577_module_62577.dev.js",
+        "prod_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62577_module_62577.prod.js"
+      },
+      {
+        "id": "62364",
+        "name": "Orbit Tiles Infinite Loop",
+        "prod_url": "https://assets.slater.app/slater/20480/62364.js?v=608286",
+        "prod_status": 200,
+        "prod_bytes": 2237,
+        "dev_url": "https://slater.app/20480/62364.js?v=747059",
+        "dev_status": 200,
+        "dev_bytes": 6077,
+        "dev_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62364_Orbit_Tiles_Infinite_Loop.dev.js",
+        "prod_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62364_Orbit_Tiles_Infinite_Loop.prod.js"
+      },
+      {
+        "id": "62350",
+        "name": "module_62350",
+        "prod_url": "https://assets.slater.app/slater/20480/62350.js?v=752922",
+        "prod_status": 200,
+        "prod_bytes": 1169,
+        "dev_url": "https://slater.app/20480/62350.js",
+        "dev_status": 200,
+        "dev_bytes": 2111,
+        "dev_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62350_module_62350.dev.js",
+        "prod_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62350_module_62350.prod.js"
+      },
+      {
+        "id": "62191",
+        "name": "module_62191",
+        "prod_url": "https://assets.slater.app/slater/20480/62191.js?v=412613",
+        "prod_status": 200,
+        "prod_bytes": 4716,
+        "dev_url": "https://slater.app/20480/62191.js",
+        "dev_status": 200,
+        "dev_bytes": 10769,
+        "dev_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62191_module_62191.dev.js",
+        "prod_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62191_module_62191.prod.js"
+      },
+      {
+        "id": "62154",
+        "name": "marquee",
+        "prod_url": "https://assets.slater.app/slater/20480/62154.js?v=440599",
+        "prod_status": 200,
+        "prod_bytes": 1566,
+        "dev_url": "https://slater.app/20480/62154.js?v=782066",
+        "dev_status": 200,
+        "dev_bytes": 2915,
+        "dev_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62154_marquee.dev.js",
+        "prod_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62154_marquee.prod.js"
+      },
+      {
+        "id": "62155",
+        "name": "Stacking Cards Parallax",
+        "prod_url": "https://assets.slater.app/slater/20480/62155.js?v=203376",
+        "prod_status": 200,
+        "prod_bytes": 1582,
+        "dev_url": "https://slater.app/20480/62155.js?v=508972",
+        "dev_status": 200,
+        "dev_bytes": 2799,
+        "dev_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62155_Stacking_Cards_Parallax.dev.js",
+        "prod_path": "C:\\Users\\MEET\\.gemini\\antigravity\\brain\\4101a700-c9f4-4080-b54a-91dc98e62dfd\\scratch\\raw_http\\slater_modules\\62155_Stacking_Cards_Parallax.prod.js"
+      }
+    ],
+    "verification": "Confirmed via unminified Slater source modules + inline scripts + live Playwright ScrollTrigger & CDP Animation inspection"
+  },
+  "animations": [
+    {
+      "id": "anim-01-dropping-cards-loader",
+      "name": "Dropping Cards Page-Load Sequence",
+      "source_module": "Slater 62411 (loading-animation.js)",
+      "pages": [
+        "/"
+      ],
+      "status": "Confirmed",
+      "trigger": "Immediate on homepage script execution (DOMContentLoaded / module load)",
+      "selectors": [
+        "[data-loading-container]",
+        "[data-loading-cards-list]",
+        "[data-loading-card]",
+        "[data-loading-background]",
+        "[data-loading-logo]",
+        "[data-loading-header]"
+      ],
+      "initial_state": "cardsList opacity: 0; cards scale: 0.5, yPercent: 0; header yPercent: -25, scale: 1.1; loader covers viewport",
+      "final_state": "Cards stack (scaleDecrease 0.1, yOffset -7.5%) over 1.5s, then peel & fall outward (x: +-0.85*exitRight, y: 1.15*exitDown, rotate: +-38deg) over 0.8s; background slides yPercent: 100 (1.5s); header settles to yPercent: 0, scale: 1.0 (1.5s); container set to display: none",
+      "duration": "Deck stack 1.5s + stagger fall 0.75s + card drop 0.8s + background wipe 1.5s (~3.4s total)",
+      "delay": "0.5s initial card list fade-in",
+      "easing": "sonder (stack, background, header), exit (card peel & logo exit)",
+      "repeat": "Once per homepage load",
+      "dependencies": [
+        "GSAP 3.15.0",
+        "CustomEase"
+      ]
+    },
+    {
+      "id": "anim-02-ink-bloom-mouse-trail",
+      "name": "Hero Sliding Mouse Trail ('Ink Bloom') & Opening Stroke",
+      "source_module": "Slater 62157 (sliding-mouse-trail.js)",
+      "pages": [
+        "/"
+      ],
+      "status": "Confirmed",
+      "trigger": "Hand-off from loader when [data-loading-header] scale settles < 1.03 (opening arch sweep), then pointermove (>150px travel) on desktop >=992px",
+      "selectors": [
+        "[data-trail=\"wrapper\"]",
+        "[data-trail=\"item\"] (pool of 18 tattoo flash artworks)"
+      ],
+      "initial_state": "Each piece opacity: 0, visibility: hidden, scale: base*0.94, clipPath: circle(0% at 50% 50%)",
+      "final_state": "Blooms to clipPath: circle(82% at 50% 50%) in 0.66s (sonder), drifts 46px opposite cursor vector in 1.9s (ink), max 5 live pieces ranked in opacity (0.94 down by 0.52); retires after 640ms idle by expanding 1.06x + blur(2.4px) soak fade over 0.9s (exit)",
+      "duration": "Intro sweep 2.2s desktop / 1.9s mobile serpentine; spawn bloom 0.66s; wake 1.9s; retire 0.9s",
+      "delay": "0s after loader 70% overlap; 900ms hold after intro stroke",
+      "easing": "sonder (bloom/scale/intro), ink (wake drift), exit (retire + blur soak)",
+      "repeat": "Intro plays once; pointer trail interactive while hero in viewport; disabled under prefers-reduced-motion",
+      "dependencies": [
+        "GSAP 3.15.0",
+        "ScrollTrigger",
+        "CustomEase"
+      ]
+    },
+    {
+      "id": "anim-03-lenis-smooth-scroll",
+      "name": "Lenis Smooth Scroll Engine",
+      "source_module": "Slater 62153 (lenis.js) + Inline SonderLenis wrapper",
+      "pages": [
+        "All public pages"
+      ],
+      "status": "Confirmed",
+      "trigger": "Global initialization on page load; synced to gsap.ticker with lagSmoothing(0)",
+      "selectors": [
+        "html.lenis",
+        "[data-typo-scroll-infinite=\"true\"]"
+      ],
+      "initial_state": "lerp: 0.1, wheelMultiplier: 0.8 on desktop; native browser touch (detached eventsTarget) on phones/touch tablets <=991px; infinite: true on desktop /tattoo-styles",
+      "final_state": "Continuous smooth wheel interpolation; pauses when Cookie preferences dialog opens",
+      "duration": "Continuous RAF (lerp 0.1)",
+      "delay": "0s",
+      "easing": "Exponential lerp (0.1)",
+      "repeat": "Continuous",
+      "dependencies": [
+        "Lenis 1.3.23",
+        "GSAP 3.15.0",
+        "ScrollTrigger"
+      ]
+    },
+    {
+      "id": "anim-04-highlight-text-scrub",
+      "name": "SplitText Word/Char Highlight & Blur Release Scrub",
+      "source_module": "Slater 62156 (highlight-text.js) + Inline blur=7 setter",
+      "pages": [
+        "/",
+        "/tattoo-artists/*",
+        "/tattoo-styles/*"
+      ],
+      "status": "Confirmed",
+      "trigger": "ScrollTrigger (start: 'top 90%', end: 'center 40%', scrub: 0.8)",
+      "selectors": [
+        "[data-highlight-text]"
+      ],
+      "initial_state": "Split into words/chars; autoAlpha: 0.12 (or 0.2 default), filter: blur(7px) on desktop >=992px (blur skipped <992px for Safari 120fps)",
+      "final_state": "autoAlpha: 1, filter: blur(0px), optional phrase italicized via data-highlight-emphasis",
+      "duration": "0.7s (ratio within 0.8s smoothed scrub timeline), stagger: 0.1",
+      "delay": "Scroll-driven",
+      "easing": "sonder (mapped from data-highlight-ease='osmo')",
+      "repeat": "Reversible with scroll",
+      "dependencies": [
+        "GSAP 3.15.0",
+        "SplitText",
+        "ScrollTrigger"
+      ]
+    },
+    {
+      "id": "anim-05-global-reveal",
+      "name": "Global Staggered & Scrubbed Element Reveal",
+      "source_module": "Slater 64769 (reveal.js)",
+      "pages": [
+        "/"
+      ],
+      "status": "Confirmed",
+      "trigger": "ScrollTrigger ('clamp(top 80%)' once for timed groups; per-item 'clamp(top 100%-step)' scrubbed over 0.55vh span for [data-reveal-scrub])",
+      "selectors": [
+        "[data-reveal=\"group\"]",
+        "[data-reveal=\"item\"] (.intro-images photos)"
+      ],
+      "initial_state": "autoAlpha: 0, y: 40px (54px on Ethos), scale: data-reveal-scale (default 1)",
+      "final_state": "autoAlpha: 1, y: 0, scale: 1",
+      "duration": "1.0s timed (stagger 0.08s) or 0.55vh scroll-scrubbed",
+      "delay": "Stagger 0.08s / 0.08vh",
+      "easing": "sonder",
+      "repeat": "Once (timed) or reversible (scrubbed)",
+      "dependencies": [
+        "GSAP 3.15.0",
+        "ScrollTrigger"
+      ]
+    },
+    {
+      "id": "anim-06-global-parallax",
+      "name": "Global Attribute-Driven Scroll Parallax",
+      "source_module": "Slater 62636 (global-parallax.js)",
+      "pages": [
+        "/"
+      ],
+      "status": "Confirmed",
+      "trigger": "ScrollTrigger ('clamp(top bottom)' to 'clamp(bottom top)', scrub: true)",
+      "selectors": [
+        "[data-parallax=\"trigger\"]",
+        "[data-parallax=\"target\"]"
+      ],
+      "initial_state": "yPercent (or xPercent): 20 (or custom data-parallax-start)",
+      "final_state": "yPercent (or xPercent): -20 (or custom data-parallax-end)",
+      "duration": "1:1 viewport scroll",
+      "delay": "0s",
+      "easing": "none (linear scrub)",
+      "repeat": "Reversible with scroll",
+      "dependencies": [
+        "GSAP 3.15.0",
+        "ScrollTrigger"
+      ]
+    },
+    {
+      "id": "anim-07-values-3d-wheel",
+      "name": "Values Cylindrical 3D Word Wheel & Corner Flash Swap",
+      "source_module": "Slater 62152 (values-scroll.js)",
+      "pages": [
+        "/"
+      ],
+      "status": "Confirmed",
+      "trigger": "Desktop (>=992px): Pinned scroll pitch wheel via gsap.ticker; Tablet/Mobile (<992px): Self-turning CSS transition ring every 1800ms while >=60% in view (tap to pause)",
+      "selectors": [
+        "[data-section=\"values\"]",
+        ".values_pin_wrapper",
+        ".values_slot",
+        ".values_ch",
+        ".values_image",
+        ".values_statement"
+      ],
+      "initial_state": "Words curved on 15deg cylindrical arc; inactive chars #224330 at 0.15 opacity; 4 corner images scale(0) rotate(45deg) translateY(50%); statement autoAlpha: 0",
+      "final_state": "Active word centre-out ink (--ink: 1 -> #00200E, opacity 1); 4 corner images scale(1) rotate(0deg) translateY(0%); outgoing images rotate(-45deg) translateY(-50%) scale(0)",
+      "duration": "Enter 1.0s, word ink 0.5s, art swap 0.66s, statement out 0.3s; mobile auto-tick 1.8s",
+      "delay": "First enter: artDelay 0.22s, stmtDelay 0.44s; subsequent gap 0.12s",
+      "easing": "expo.out / cubic-bezier(0.16, 1, 0.3, 1)",
+      "repeat": "Scroll-driven on desktop; infinite 1.8s loop on <992px",
+      "dependencies": [
+        "GSAP 3.15.0",
+        "CSS @property --ink"
+      ]
+    },
+    {
+      "id": "anim-08-marquee-scroll-direction",
+      "name": "Velocity/Direction-Aware Infinite Marquee",
+      "source_module": "Slater 62154 (marquee.js)",
+      "pages": [
+        "/",
+        "/tattoo-artists/*",
+        "/tattoo-booking-form"
+      ],
+      "status": "Confirmed",
+      "trigger": "ScrollTrigger ('top bottom' to 'bottom top') plays/pauses loop and inverts direction on upward scroll + horizontal scrub shift",
+      "selectors": [
+        "[data-marquee-scroll-direction-target]",
+        "[data-marquee-collection-target]",
+        "[data-marquee-scroll-target]"
+      ],
+      "initial_state": "xPercent: -100 (or 100)",
+      "final_state": "Continuous xPercent loop + scrubbed xvw offset",
+      "duration": "speed * (collectionWidth / innerWidth) * breakpointMultiplier",
+      "delay": "0s",
+      "easing": "linear",
+      "repeat": "Infinite while in viewport; static single wrapped heading under prefers-reduced-motion",
+      "dependencies": [
+        "GSAP 3.15.0",
+        "ScrollTrigger"
+      ]
+    },
+    {
+      "id": "anim-09-stacking-cards-parallax",
+      "name": "Meet the Artists Stacking Cards Cover & Staggered Reveal",
+      "source_module": "Slater 62155 (Stacking Cards Parallax.js)",
+      "pages": [
+        "/"
+      ],
+      "status": "Confirmed",
+      "trigger": "Card reveal once at 'top 70%'; Desktop (>=992px) cover scrub as next card travels 'top bottom' -> 'top top'",
+      "selectors": [
+        "[data-stacking-cards-item]",
+        "[data-stacking-cards-img]",
+        ".artist_card_name > span"
+      ],
+      "initial_state": "Reveal: style tags autoAlpha 0 y 0.75rem; name yPercent 105; portrait yPercent 12 autoAlpha 0; bio y 1.25rem. Cover start: yPercent 0, scale 1, --card-dim 0",
+      "final_state": "Covered card sinks to yPercent: 50, scale: 0.92, --card-dim: 0.5 (#0b120e overlay), portrait yPercent: 8",
+      "duration": "Reveal: 0.8s-1.2s; Cover: 1:1 scroll scrub",
+      "delay": "Staggers 0.05s - 0.4s",
+      "easing": "sonder (reveal), none (cover scrub)",
+      "repeat": "Reveal once; cover reversible on desktop",
+      "dependencies": [
+        "GSAP 3.15.0",
+        "ScrollTrigger"
+      ]
+    },
+    {
+      "id": "anim-10-artists-tarot-fan-spread",
+      "name": "Artists Tarot Spread Deal & Brush-Stroke Ink Flood",
+      "source_module": "Inline Script #18 + Inline Style #17 (.artist_list / .artist_tile)",
+      "pages": [
+        "/"
+      ],
+      "status": "Confirmed",
+      "trigger": "IntersectionObserver (threshold 0.35) deals fan from center pile; pointerenter/focus (desktop) or mid-screen scroll band / 2.8s cycle (touch) triggers .is-inked",
+      "selectors": [
+        ".artist_list",
+        ".artist_list_item",
+        ".artist_tile",
+        ".tile_stroke"
+      ],
+      "initial_state": "Piled at center (--dx, translateY 5rem, opacity 0); un-inked duotone portrait via SVG #sonder-plate filter + 3px horizontal line-screen mask; fan angle (i - mid) * 7deg",
+      "final_state": "Dealt into arched 4-card fan (1100ms sonder, 90ms stagger). Hovered card straightens (--r: 0deg, --y: -1.5rem), pushes neighbors +-3.5rem, snakes 760px SVG brush stroke in artist's CMS accent color (1.8s/1.4s), wipes color portrait in via clip-path",
+      "duration": "Deal 1100ms; neighbor push 900ms; ink stroke 1800ms; color clip-path 550ms",
+      "delay": "Deal stagger 90ms per card; choreographed 60ms-640ms text color delays matching stroke rise",
+      "easing": "sonder (deal & fan lift), ink (stroke & clip), exit (leave)",
+      "repeat": "Interactive on hover/focus",
+      "dependencies": [
+        "CSS @property --ai-len / --ai-w",
+        "SVG #sonder-plate filter"
+      ]
+    },
+    {
+      "id": "anim-11-styles-hover-band-and-elastic-cards",
+      "name": "Styles List Polygon Mask Band & Elastic Preview Cards",
+      "source_module": "Inline Script #19 + Slater 62359 (infinite-scroll.js)",
+      "pages": [
+        "/",
+        "/tattoo-styles"
+      ],
+      "status": "Confirmed",
+      "trigger": "Pointer movement / focus on desktop >=1001px; mid-viewport IntersectionObserver band (-49% rootMargin) on touch; infinite Lenis wrap on /tattoo-styles desktop",
+      "selectors": [
+        ".styles_wrap",
+        ".typo-scroll",
+        ".styles_item",
+        ".styles_item_image_wrap",
+        ".styles_item_img_inner"
+      ],
+      "initial_state": "Dark green highlight band clipped to 50%/50%; dual flanking preview cards autoAlpha: 0, scale: 0.5, rotate: +-7deg",
+      "final_state": "Polygon clip-path smoothly tracks active row (lerp 0.16); preview cards pop to scale: 1, rotate: 0 over 1.15s with elastic.out(1, 0.7) + +-26px pointer parallax; on leave, cards drift +-70px and fall 1.15x height with +-16deg tilt over 0.75s",
+      "duration": "Pop 1.15s, fall 0.75s, band lerp per-frame",
+      "delay": "Card stagger 0.05s",
+      "easing": "elastic.out(1, 0.7) (enter), exit (fall)",
+      "repeat": "Interactive",
+      "dependencies": [
+        "GSAP 3.15.0",
+        "Lenis (infinite mode on /tattoo-styles)"
+      ]
+    },
+    {
+      "id": "anim-12-tarot-teaser-throw-deal-turn",
+      "name": "Home Teaser Tarot ('Your Stories, Our Tradition') 3-Stage Reading",
+      "source_module": "Slater 62191 (home-teaser-tarot.js)",
+      "pages": [
+        "/"
+      ],
+      "status": "Confirmed",
+      "trigger": "ScrollTrigger at 'top 25%' plays full timeline to 'turned' (reverses at 1.67x speed on onLeaveBack); click/Enter/Space flips individual revealed cards",
+      "selectors": [
+        "[data-tarot-teaser]",
+        "[data-tarot-card]",
+        "[data-tarot-flip]",
+        "[data-tarot-turn]"
+      ],
+      "initial_state": "5 tarot cards off-screen alternating left/right (+-22deg), back face up (rotationY: 0); headline lines yPercent: 110",
+      "final_state": "Stage 1: Thrown into central deck pile & squared up. Stage 2: Dealt into 5-card arc (desktop) or 2-1-2 grid (mobile). Stage 3: Center-outward 3D flip (rotationY: 180, lift yPercent -6 / scale 1.05). Click toggles rotationY 180 <-> 0 (0.8s ink)",
+      "duration": "~4.2s master sequence; individual card tap flip 0.8s",
+      "delay": "Accelerating throw gaps [0.15, 0.12, 0.1, 0.08]s; deal stagger 0.08s; flip stagger 0.16s",
+      "easing": "sonder (throw/deal/flip), ink (y-arc, square-up, tap flip)",
+      "repeat": "Reversible on scroll above trigger; interactive card flips",
+      "dependencies": [
+        "GSAP 3.15.0",
+        "ScrollTrigger"
+      ]
+    },
+    {
+      "id": "anim-13-art-of-love-zigzag-drift",
+      "name": "Art of Love Testimonials Per-Card Zigzag Parallax",
+      "source_module": "Inline Script #20 ([data-love-wrap])",
+      "pages": [
+        "/",
+        "/tattoo-styles/*"
+      ],
+      "status": "Confirmed",
+      "trigger": "Per-card ScrollTrigger ('top bottom' to 'bottom top') with individualized scrub lag",
+      "selectors": [
+        "[data-love-wrap]",
+        "[data-love-card]",
+        "[data-love-text]"
+      ],
+      "initial_state": "6 cards positioned at staggered % coordinates with yPercent [35..55] and rotation [-2..+2]deg; center heading y: 8%",
+      "final_state": "Cards drift to yPercent [-15..-30] and rotation [-1..+1]deg (scrub 1.0 to 1.6); heading drifts to y: -8% (scrub 6)",
+      "duration": "Scroll-scrubbed (1.0s - 6.0s smoothing)",
+      "delay": "0s",
+      "easing": "none",
+      "repeat": "Reversible with scroll",
+      "dependencies": [
+        "GSAP 3.15.0",
+        "ScrollTrigger"
+      ]
+    },
+    {
+      "id": "anim-14-work-flex-accordion-cards",
+      "name": "Selected Work Horizontal Flex-Grow Card Accordion",
+      "source_module": "Inline Script #23 + Inline Style #23 (.work_wrap)",
+      "pages": [
+        "/",
+        "/tattoo-styles/*"
+      ],
+      "status": "Confirmed",
+      "trigger": "pointerover / focusin / ArrowLeft & ArrowRight keys on desktop (>991px); native horizontal scroll-snap on <=991px",
+      "selectors": [
+        ".work_wrap",
+        ".work_list",
+        ".work_item",
+        ".work_card_visual_img"
+      ],
+      "initial_state": "Card 0 active (flexGrow: 2.667, full color); inactive cards flexGrow: 1, grayscale(1) + 80% dark green veil",
+      "final_state": "Hovered card expands to flexGrow: 2.667 over 1.2s (ink), removes grayscale & veil, slides title & artist/style glass pills in; vertical image scrub yPercent 10",
+      "duration": "1.2s flex-grow & image width; 0.3s-0.9s staggered veil/filter/title transitions",
+      "delay": "Title 0.35s, meta pills 0.5s",
+      "easing": "ink",
+      "repeat": "Interactive",
+      "dependencies": [
+        "GSAP 3.15.0",
+        "ScrollTrigger",
+        "CustomEase"
+      ]
+    },
+    {
+      "id": "anim-15-faq-accordion",
+      "name": "FAQ Single-Open Height Accordion",
+      "source_module": "Inline Script #21 (.accordion_list)",
+      "pages": [
+        "/",
+        "/tattoo-booking-form"
+      ],
+      "status": "Confirmed",
+      "trigger": "Click on .accordion_toggle_button (auto-closes previously open item and refreshes ScrollTrigger)",
+      "selectors": [
+        ".accordion_component",
+        ".accordion_toggle_button",
+        ".accordion_content_wrap"
+      ],
+      "initial_state": "display: none, height: 0, aria-expanded: false",
+      "final_state": "display: block, height: auto, .is-active on parent card, aria-expanded: true",
+      "duration": "0.3s",
+      "delay": "0s",
+      "easing": "ink",
+      "repeat": "Interactive toggle",
+      "dependencies": [
+        "GSAP 3.15.0",
+        "ScrollTrigger"
+      ]
+    },
+    {
+      "id": "anim-16-cta-flash-spotlight",
+      "name": "Book the Experience Dual-Layer Radial Mask Flash Banner",
+      "source_module": "Inline Script #22 + Inline Style #24 (.cta_wrap)",
+      "pages": [
+        "/",
+        "/tattoo-styles/*"
+      ],
+      "status": "Confirmed",
+      "trigger": "IntersectionObserver (200px rootMargin) starts sinusoidal idle drift; pointermove tracks cursor with lag=9 smoothing",
+      "selectors": [
+        ".cta_wrap",
+        ".cta_flash_layer.is-near",
+        ".cta_flash_layer.is-far"
+      ],
+      "initial_state": "22rem (12rem mobile) elliptical radial-gradient mask drifting on Lissajous sine curve",
+      "final_state": "Mask follows pointer (--mx, --my) while near/far tattoo flash layers counter-drift (--px, --py at 1.0x and 0.34x depth); hover lifts banner -0.125rem (460ms)",
+      "duration": "Continuous RAF (lag 9) + 460ms/520ms hover transitions",
+      "delay": "0s",
+      "easing": "cubic-bezier(0.22, 0.85, 0.3, 1)",
+      "repeat": "Continuous while visible",
+      "dependencies": [
+        "IntersectionObserver",
+        "CSS mask-image"
+      ]
+    },
+    {
+      "id": "anim-17-sticky-cta-character-roll",
+      "name": "Sticky Bottom CTA Contextual Morph & Character Roll",
+      "source_module": "Inline Script #14 (.cta_sticky)",
+      "pages": [
+        "/",
+        "/tattoo-artists",
+        "/tattoo-artists/*",
+        "/tattoo-styles/*"
+      ],
+      "status": "Confirmed",
+      "trigger": "1px midline IntersectionObserver detecting when artist/style cards cross behind the fixed bottom button",
+      "selectors": [
+        ".cta_sticky",
+        ".cta_stack_item",
+        ".cta_roll_char"
+      ],
+      "initial_state": "Default zone ('Book a Session' -> /tattoo-booking-form)",
+      "final_state": "Swaps to ghost/artist theme and rolls characters vertically per-letter (up to 24ms stagger) into 'Book with {Artist}' or 'Explore {Style}', resizing button width smoothly",
+      "duration": "~620ms character roll",
+      "delay": "min(24ms, 320/n) per character",
+      "easing": "ink",
+      "repeat": "Scroll-contextual",
+      "dependencies": [
+        "IntersectionObserver"
+      ]
+    },
+    {
+      "id": "anim-18-footer-parallax-and-wordmark",
+      "name": "Footer Uncover Parallax & 6-Letter Split Wordmark Rise",
+      "source_module": "Slater 62634 (footer.js) + Inline Script #24",
+      "pages": [
+        "All pages with footer"
+      ],
+      "status": "Confirmed",
+      "trigger": "Parallax scrubbed from 'clamp(top bottom)' to 'clamp(top top)'; wordmark rises via IntersectionObserver at 0.6 ratio",
+      "selectors": [
+        "[data-footer-parallax]",
+        "[data-footer-parallax-inner]",
+        "[data-footer-wordmark]",
+        ".footer_sublogo svg"
+      ],
+      "initial_state": "Footer inner yPercent: -25; SONDER 6 clipped letter slices yPercent: 102; 'Tattoo' & 'London' SVG groups yPercent: 120",
+      "final_state": "Footer inner settles to yPercent: 0; SONDER letters rise over 1.2s (stagger 0.08s), followed by 'Tattoo' & 'London' over 1.0s (delay 0.55s, stagger 0.12s)",
+      "duration": "1.2s letters + 1.0s sublogo words",
+      "delay": "0.55s for sublogo words",
+      "easing": "linear (parallax), sonder (wordmark rise)",
+      "repeat": "Re-arms if scrolled completely back below viewport",
+      "dependencies": [
+        "GSAP 3.15.0",
+        "ScrollTrigger"
+      ]
+    },
+    {
+      "id": "anim-19-page-transition-drawsvg",
+      "name": "Cross-Page DrawSVG S-Curve Wipe ('sonder-pt')",
+      "source_module": "Inline Head/Body Page Transition Script + Inline Style #3",
+      "pages": [
+        "All pages (internal link clicks)"
+      ],
+      "status": "Confirmed",
+      "trigger": "Intercepts internal <a> clicks; stores destination theme & label in sessionStorage('sonder-pt') for arrival reveal",
+      "selectors": [
+        ".pt-draw",
+        "html.pt-in"
+      ],
+      "initial_state": "SVG S-curve path (M1180 150 C 940 -40 ...) drawSVG: 0% with #203228 or artist accent color stroke",
+      "final_state": "Draws thick round-capped S-curve across entire viewport + italic Menobanner destination title (#f7e4e8), navigates, then lifts overlay with .pt-rise (1s sonder)",
+      "duration": "~0.8s draw-in + 1.0s arrival rise",
+      "delay": "0s",
+      "easing": "power2.inOut (DrawSVG), sonder (arrival rise)",
+      "repeat": "Per internal navigation",
+      "dependencies": [
+        "GSAP 3.15.0",
+        "DrawSVGPlugin",
+        "sessionStorage"
+      ]
+    },
+    {
+      "id": "anim-20-mobile-expanding-bottom-nav",
+      "name": "Mobile Expanding Bottom Pill Navigation",
+      "source_module": "Slater 62577 (mobile-navigation.js)",
+      "pages": [
+        "All pages (<880px / mobile & portrait tablet)"
+      ],
+      "status": "Confirmed",
+      "trigger": "Click on [data-bottom-nav-toggle] (Escape key closes)",
+      "selectors": [
+        "[data-bottom-nav-init]",
+        "[data-bottom-nav-inner]",
+        "[data-bottom-nav-panel]",
+        "[data-bottom-nav-reveal]"
+      ],
+      "initial_state": "Closed pill width min(90vw, 15em), height 3rem (48px); panel autoAlpha: 0, inert: true",
+      "final_state": "Expands to width min(90vw, 25em) & auto height (0.65s sonder), morphs 2-bar icon to X (+-45deg, 0.4s ink), reveals links (0.6s, stagger 0.03s) and scales divider (1.1s)",
+      "duration": "Open 0.65s (divider 1.1s); Close 0.45s",
+      "delay": "Links 0.1s",
+      "easing": "sonder (open), ink (bars & close shell), exit (close links)",
+      "repeat": "Interactive toggle",
+      "dependencies": [
+        "GSAP 3.15.0"
+      ]
+    },
+    {
+      "id": "anim-21-gallery-2d-canvas-and-detail",
+      "name": "Tattoo Gallery 2D Infinite-Feel Drag/Wheel Canvas & Pair Detail View",
+      "source_module": "Inline Script #29 (/tattoo-gallery)",
+      "pages": [
+        "/tattoo-gallery"
+      ],
+      "status": "Confirmed",
+      "trigger": "Detroit-style centered logo intro on load; GSAP Observer wheel/drag/throw navigation; sentence filter clip-path wipe; tile click FLIP-style detail zoom",
+      "selectors": [
+        "[data-gx]",
+        "[data-gx-field]",
+        ".gx_tile",
+        "[data-gx-detail]",
+        "[data-pop]"
+      ],
+      "initial_state": "Logo scaled 2.4x (1.8x mobile) at center; tiles clipped inset(100% 0 0 0)",
+      "final_state": "Logo flies to navbar (1.0s sonder), tiles unclip (1.1s sonder, stagger 0.05s); 2D glide (lerp 0.06), speed-based scale shrink (--gx-s), idle drift after 2.4s; clicking tile scales field to 0.94 and tweens photo + metadata panel into 12-col pair view (1.1s sonder)",
+      "duration": "Intro 1.1s; Filter out 0.5s / in 1.1s; Detail open 1.1s / step 0.8s / close 1.0s",
+      "delay": "Panel children delay 0.4s, stagger 0.07s",
+      "easing": "sonder (reveals & detail FLIP), ink (cursor label, filter width glide, popovers), exit (filter out & close)",
+      "repeat": "Continuous interactive 60fps ticker",
+      "dependencies": [
+        "GSAP 3.15.0",
+        "Observer",
+        "CustomEase"
+      ]
+    },
+    {
+      "id": "anim-22-style-orbit-and-shop-map",
+      "name": "Style Detail 3D Tilted Orbit Ring & Find-the-Shop Vector Map Camera",
+      "source_module": "Inline Script #36 (/tattoo-styles/*) + Slater 62364 + Inline Script #30 (/find-the-shop)",
+      "pages": [
+        "/tattoo-styles/*",
+        "/find-the-shop"
+      ],
+      "status": "Confirmed",
+      "trigger": "Style pages: auto-stepping ring every 2.5s (1.6s move + 0.9s pause) + scroll-flattening scrub; Shop page: 3.6s SplitText/clipPath/map-pin intro + route chip clicks",
+      "selectors": [
+        ".style_orbit_tile",
+        "[data-shop]",
+        "[data-shop-map] svg",
+        "#route-putney",
+        "#route-parsons",
+        "#route-bus"
+      ],
+      "initial_state": "Orbit tiles arranged on ellipse (Rx=0.4w, Ry=0.31h) with depth scale 0.4..1.0 and blur 0..4px; Shop map routes strokeDashoffset = totalLength",
+      "final_state": "Orbit advances 1 slot per 2.5s and flattens Ry by 60% on scroll; Shop map animates SVG viewBox camera (1.2s sonder) and draws walking route strokeDashoffset -> 0",
+      "duration": "Orbit step 1.6s + 0.9s pause; Shop intro ~3.6s; Map camera zoom 1.2s",
+      "delay": "Orbit start 0.6s; Shop intro 0.25s",
+      "easing": "sonder",
+      "repeat": "Orbit loops while in viewport; Shop routes interactive",
+      "dependencies": [
+        "GSAP 3.15.0",
+        "ScrollTrigger",
+        "SplitText"
+      ]
+    }
+  ],
+  "cdp_raw_animations_sample": [
+    {
+      "id": "1",
+      "name": "opacity",
+      "type": "CSSTransition",
+      "playState": "running",
+      "startTime": 2573.1,
+      "currentTime": 0,
+      "source": {
+        "delay": 0,
+        "duration": 420,
+        "easing": "linear",
+        "iterations": 1,
+        "fill": "backwards",
+        "direction": "normal",
+        "backendNodeId": 77
+      }
+    },
+    {
+      "id": "3",
+      "name": "opacity",
+      "type": "CSSTransition",
+      "playState": "running",
+      "startTime": 2573.1,
+      "currentTime": 0,
+      "source": {
+        "delay": 0,
+        "duration": 420,
+        "easing": "linear",
+        "iterations": 1,
+        "fill": "backwards",
+        "direction": "normal",
+        "backendNodeId": 73
+      }
+    },
+    {
+      "id": "4",
+      "name": "opacity",
+      "type": "CSSTransition",
+      "playState": "running",
+      "startTime": 2573.1,
+      "currentTime": 0,
+      "source": {
+        "delay": 0,
+        "duration": 420,
+        "easing": "linear",
+        "iterations": 1,
+        "fill": "backwards",
+        "direction": "normal",
+        "backendNodeId": 79
+      }
+    },
+    {
+      "id": "7",
+      "name": "opacity",
+      "type": "CSSTransition",
+      "playState": "running",
+      "startTime": 2573.1,
+      "currentTime": 0,
+      "source": {
+        "delay": 0,
+        "duration": 420,
+        "easing": "linear",
+        "iterations": 1,
+        "fill": "backwards",
+        "direction": "normal",
+        "backendNodeId": 67
+      }
+    },
+    {
+      "id": "8",
+      "name": "opacity",
+      "type": "CSSTransition",
+      "playState": "running",
+      "startTime": 2573.1,
+      "currentTime": 0,
+      "source": {
+        "delay": 0,
+        "duration": 420,
+        "easing": "linear",
+        "iterations": 1,
+        "fill": "backwards",
+        "direction": "normal",
+        "backendNodeId": 71
+      }
+    },
+    {
+      "id": "9",
+      "name": "opacity",
+      "type": "CSSTransition",
+      "playState": "running",
+      "startTime": 2573.1,
+      "currentTime": 0,
+      "source": {
+        "delay": 0,
+        "duration": 420,
+        "easing": "linear",
+        "iterations": 1,
+        "fill": "backwards",
+        "direction": "normal",
+        "backendNodeId": 69
+      }
+    },
+    {
+      "id": "14",
+      "name": "opacity",
+      "type": "CSSTransition",
+      "playState": "running",
+      "startTime": 2573.1,
+      "currentTime": 0,
+      "source": {
+        "delay": 0,
+        "duration": 420,
+        "easing": "linear",
+        "iterations": 1,
+        "fill": "backwards",
+        "direction": "normal",
+        "backendNodeId": 75
+      }
+    },
+    {
+      "id": "2",
+      "name": "opacity",
+      "type": "CSSTransition",
+      "playState": "running",
+      "startTime": 2573.131,
+      "currentTime": -0.03099999919342622,
+      "source": {
+        "delay": 0,
+        "duration": 420,
+        "easing": "linear",
+        "iterations": 1,
+        "fill": "backwards",
+        "direction": "normal",
+        "backendNodeId": 68
+      }
+    },
+    {
+      "id": "5",
+      "name": "opacity",
+      "type": "CSSTransition",
+      "playState": "running",
+      "startTime": 2573.131,
+      "currentTime": -0.03099999919342622,
+      "source": {
+        "delay": 0,
+        "duration": 420,
+        "easing": "linear",
+        "iterations": 1,
+        "fill": "backwards",
+        "direction": "normal",
+        "backendNodeId": 66
+      }
+    },
+    {
+      "id": "6",
+      "name": "opacity",
+      "type": "CSSTransition",
+      "playState": "running",
+      "startTime": 2573.131,
+      "currentTime": -0.03099999919342622,
+      "source": {
+        "delay": 0,
+        "duration": 420,
+        "easing": "linear",
+        "iterations": 1,
+        "fill": "backwards",
+        "direction": "normal",
+        "backendNodeId": 78
+      }
+    },
+    {
+      "id": "10",
+      "name": "opacity",
+      "type": "CSSTransition",
+      "playState": "running",
+      "startTime": 2573.131,
+      "currentTime": -0.03099999919342622,
+      "source": {
+        "delay": 0,
+        "duration": 420,
+        "easing": "linear",
+        "iterations": 1,
+        "fill": "backwards",
+        "direction": "normal",
+        "backendNodeId": 74
+      }
+    },
+    {
+      "id": "11",
+      "name": "opacity",
+      "type": "CSSTransition",
+      "playState": "running",
+      "startTime": 2573.131,
+      "currentTime": -0.03099999919342622,
+      "source": {
+        "delay": 0,
+        "duration": 420,
+        "easing": "linear",
+        "iterations": 1,
+        "fill": "backwards",
+        "direction": "normal",
+        "backendNodeId": 70
+      }
+    },
+    {
+      "id": "12",
+      "name": "opacity",
+      "type": "CSSTransition",
+      "playState": "running",
+      "startTime": 2573.131,
+      "currentTime": -0.03099999919342622,
+      "source": {
+        "delay": 0,
+        "duration": 420,
+        "easing": "linear",
+        "iterations": 1,
+        "fill": "backwards",
+        "direction": "normal",
+        "backendNodeId": 72
+      }
+    },
+    {
+      "id": "13",
+      "name": "opacity",
+      "type": "CSSTransition",
+      "playState": "running",
+      "startTime": 2573.131,
+      "currentTime": -0.03099999919342622,
+      "source": {
+        "delay": 0,
+        "duration": 420,
+        "easing": "linear",
+        "iterations": 1,
+        "fill": "backwards",
+        "direction": "normal",
+        "backendNodeId": 76
+      }
+    },
+    {
+      "id": "15",
+      "name": "opacity",
+      "type": "CSSTransition",
+      "playState": "running",
+      "startTime": 2711.884,
+      "currentTime": 0.015999999718019353,
+      "source": {
+        "delay": 0,
+        "duration": 300,
+        "easing": "ease",
+        "iterations": 1,
+        "fill": "backwards",
+        "direction": "normal",
+        "backendNodeId": 91
+      }
+    },
+    {
+      "id": "16",
+      "name": "opacity",
+      "type": "CSSTransition",
+      "playState": "running",
+      "startTime": 7392.284,
+      "currentTime": 0.016000000436555695,
+      "source": {
+        "delay": 0,
+        "duration": 300,
+        "easing": "ease",
+        "iterations": 1,
+        "fill": "backwards",
+        "direction": "normal",
+        "backendNodeId": 115
+      }
+    },
+    {
+      "id": "17",
+      "name": "display",
+      "type": "CSSTransition",
+      "playState": "running",
+      "startTime": 7392.284,
+      "currentTime": 0.016000000436555695,
+      "source": {
+        "delay": 0,
+        "duration": 300,
+        "easing": "ease",
+        "iterations": 1,
+        "fill": "backwards",
+        "direction": "normal",
+        "backendNodeId": 91
+      }
+    },
+    {
+      "id": "18",
+      "name": "opacity",
+      "type": "CSSTransition",
+      "playState": "running",
+      "startTime": 7392.284,
+      "currentTime": 0.016000000436555695,
+      "source": {
+        "delay": 0,
+        "duration": 300,
+        "easing": "ease",
+        "iterations": 1,
+        "fill": "backwards",
+        "direction": "normal",
+        "backendNodeId": 91
+      }
+    }
+  ]
+}
