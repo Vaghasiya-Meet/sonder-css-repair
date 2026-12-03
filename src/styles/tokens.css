@@ -1,0 +1,184 @@
+/* ============================================================================
+   Sonder Tattoo London — Design Tokens
+   ----------------------------------------------------------------------------
+   Human-owned. This is the first place to look before changing a colour,
+   font size, spacing step, radius, shadow or easing curve.
+
+   Imported by src/styles/index.css into @layer tokens, which sits *after*
+   the frozen vendor layer. That means these aliases win over vendor values
+   when a name is reused, but no vendor file needs to be edited.
+
+   The raw Lumos variables (--_swatch---*, --_theme---*, --_spacing---*,
+   --_typography---*, --radius--*, ...) are still defined by the vendor port.
+   This file gives them short, stable, human-friendly names and adds the few
+   values the vendor never exposed as variables (ease curves, shadows).
+
+   Theme note:
+   The --_theme---* variables change inside .u-theme-dark / .u-theme-brand.
+   A :root alias such as `--color-bg: var(--_theme---background)` would
+   resolve once to the light value and then inherit that everywhere, so it
+   would NOT follow theme switches. Use --_theme---* directly on elements
+   that sit inside themed sections, or define a per-theme token block.
+   ========================================================================== */
+
+:root {
+  /* --------------------------------------------------------------------------
+     Brand palette (static swatches)
+     -------------------------------------------------------------------------- */
+  --color-forest-500: #355342; /* master forest green */
+  --color-forest-600: #2a4235;
+  --color-forest-700: #203228; /* deep forest ink / body copy */
+  --color-forest-800: #15211a;
+  --color-forest-900: #0b110d;
+
+  --color-rose-500: #d87a8b; /* master dusty rose */
+  --color-rose-600: #ad626f;
+  --color-rose-700: #824953; /* editorial headings on blush */
+  --color-rose-800: #563138;
+  --color-rose-900: #2b181c;
+
+  --color-blush-100: #f7e4e8; /* default paper canvas */
+  --color-blush-200: #efcad1;
+  --color-blush-300: #e8afb9;
+  --color-blush-400: #e095a2;
+
+  --color-sage-100: #d7ddd9; /* secondary card surface */
+  --color-sage-200: #aebab3; /* soft borders */
+  --color-sage-300: #86988e;
+  --color-sage-400: #5d7568;
+
+  --color-white: #ffffff;
+  --color-neutral-200: #ebebeb;
+  --color-neutral-500: #2f2b2d;
+  --color-neutral-600: #1f1d1e;
+
+  --color-transparent-rose-10: rgba(247, 228, 232, 0.1);
+  --color-transparent-rose-20: rgba(247, 228, 232, 0.2);
+  --color-transparent-rose-30: rgba(247, 228, 232, 0.3);
+
+  /* Artist CMS signature pigments */
+  --color-artist-alex: #355342;
+  --color-artist-nick: #b85568;
+  --color-artist-sophie: #7a5230;
+  --color-artist-carl: #3b4a6b;
+
+  /* --------------------------------------------------------------------------
+     Semantic text / border aliases (light paper default)
+     For dark and brand surfaces use --_theme---headings,
+     --_theme---body-primary, --_theme---border, --_theme---border-light.
+     -------------------------------------------------------------------------- */
+  --color-text-body: var(--_swatch---primary--primary-700);
+  --color-text-heading: var(--_swatch---secondary--secondary-700);
+  --color-text-muted: var(--_swatch---neutral--neutral-500);
+  --color-border: var(--_swatch---primary--primary-500);
+  --color-border-soft: var(--_swatch---primary--primary-200);
+
+  /* --------------------------------------------------------------------------
+     Typography
+     -------------------------------------------------------------------------- */
+  --font-display: Menobanner, Georgia, serif;
+  --font-body: Ppneuemontreal, Impact, sans-serif;
+
+  --text-display-1: var(--_typography---font-size--display1);
+  --text-display-2: var(--_typography---font-size--display2);
+  --text-h1: var(--_typography---font-size--h1);
+  --text-h2: var(--_typography---font-size--h2);
+  --text-h3: var(--_typography---font-size--h3);
+  --text-h4: var(--_typography---font-size--h4);
+  --text-h5: var(--_typography---font-size--h5);
+  --text-h6: var(--_typography---font-size--h6);
+  --text-large: var(--_typography---font-size--text-large);
+  --text-main: var(--_typography---font-size--text-main);
+  --text-small: var(--_typography---font-size--text-small);
+  --text-label-large: var(--_typography---font-size--label-large);
+  --text-label-main: var(--_typography---font-size--label-main);
+  --text-label-small: var(--_typography---font-size--label-small);
+
+  --leading-display: 0.8;
+  --leading-tight: 1;
+  --leading-snug: 1.1;
+  --leading-copy: 1.3;
+  --leading-relaxed: 1.5;
+  --tracking-tight: -0.03em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.02em;
+
+  --trim-display-top: 0.44em;
+  --trim-display-bottom: 0.31em;
+  --trim-body-top: 0.38em;
+  --trim-body-bottom: 0.35em;
+
+  /* --------------------------------------------------------------------------
+     Spacing (fluid, 320px → 1440px, owned by vendor clamp scale)
+     -------------------------------------------------------------------------- */
+  --space-1: var(--_spacing---space--1);
+  --space-2: var(--_spacing---space--2);
+  --space-3: var(--_spacing---space--3);
+  --space-4: var(--_spacing---space--4);
+  --space-5: var(--_spacing---space--5);
+  --space-6: var(--_spacing---space--6);
+  --space-7: var(--_spacing---space--7);
+  --space-8: var(--_spacing---space--8);
+
+  --section-space-small: var(--_spacing---section-space--small);
+  --section-space: var(--_spacing---section-space--main);
+  --section-space-large: var(--_spacing---section-space--large);
+  --section-space-page-top: var(--_spacing---section-space--page-top);
+
+  --page-gutter: var(--site--margin);
+  --page-gutter-small: var(--site--margin-small);
+  --grid-gutter: var(--site--gutter);
+
+  /* --------------------------------------------------------------------------
+     Layout
+     -------------------------------------------------------------------------- */
+  --max-width-main: var(--max-width--main);
+  --max-width-small: var(--max-width--small);
+  --max-width-full: var(--max-width--full);
+  --nav-height: var(--nav--height);
+
+  /* --------------------------------------------------------------------------
+     Radii
+     -------------------------------------------------------------------------- */
+  --radius-sm: var(--radius--small, 0.25rem);
+  --radius-md: var(--radius--medium, 0.5rem);
+  --radius-lg: var(--radius--main, 1rem);
+  --radius-pill: var(--radius--round, 100vw);
+
+  /* --------------------------------------------------------------------------
+     Borders & focus
+     -------------------------------------------------------------------------- */
+  --border-width: var(--border-width--main, 0.094rem);
+  --focus-width: var(--focus--width, 0.125rem);
+  --focus-offset-outer: var(--focus--offset-outer, 0.1875rem);
+  --focus-offset-inner: var(--focus--offset-inner, -0.125rem);
+
+  /* --------------------------------------------------------------------------
+     Shadows (literal values: the vendor exposes these only as rule output)
+     -------------------------------------------------------------------------- */
+  --shadow-artist-card: 0 1.5rem 2rem -1.5rem rgba(32, 50, 40, 0.35);
+  --shadow-artist-card-inked: 0 1.75rem 2.5rem -1.75rem
+    color-mix(in srgb, var(--artist-c, #203228) 70%, transparent);
+  --shadow-testimonial: 0 1.5rem 2rem -1.5rem rgba(32, 50, 40, 0.34),
+    0 0.125rem 0.375rem rgba(32, 50, 40, 0.07);
+
+  /* --------------------------------------------------------------------------
+     Motion
+     -------------------------------------------------------------------------- */
+  --ease-ink: cubic-bezier(0.22, 0.85, 0.3, 1);
+  --ease-sonder: cubic-bezier(0.625, 0.05, 0, 1);
+  --ease-exit: cubic-bezier(0.5, 0, 0.75, 0);
+  --ease-expo-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 640ms;
+
+  /* --------------------------------------------------------------------------
+     Breakpoints (documentation only — CSS media queries cannot use var())
+     mobile: 27em (432px) / 390px design width
+     small:  42em (672px)
+     medium: 53em (848px) / mobile nav boundary
+     large:  55em (880px) / desktop nav boundary
+     -------------------------------------------------------------------------- */
+}

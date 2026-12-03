@@ -1,0 +1,25 @@
+/* ============================================================================
+   Sonder Tattoo London — stylesheet entry point
+   ----------------------------------------------------------------------------
+   This is the only stylesheet imported by src/main.tsx.
+
+   Cascade layers, weakest → strongest:
+     vendor      frozen port of the original Webflow CSS (read-only)
+     tokens      human-owned design tokens / aliases
+     base        reserved: element-level app baseline
+     layout      reserved: shell, grid and page-layout primitives
+     components  reserved: shared component-owned styles
+     pages       reserved: page-owned styles (non-module fallback)
+     overrides   human-owned patches for vendor CSS
+
+   Any CSS Module or unlayered page stylesheet outranks every layer above,
+   which is what lets a page take ownership of its own rules without editing
+   vendor code.
+   ========================================================================== */
+
+@layer vendor, tokens, base, layout, components, pages, overrides;
+
+@import './vendor/lumos-foundation.css' layer(vendor);
+@import './vendor/sonder-embeds.css' layer(vendor);
+@import './tokens.css' layer(tokens);
+@import './overrides.css' layer(overrides);
