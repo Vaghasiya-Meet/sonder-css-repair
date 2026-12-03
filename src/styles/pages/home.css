@@ -1,0 +1,217 @@
+/* ============================================================================
+   Home page — / (HomePage)
+   ----------------------------------------------------------------------------
+   Owned by the Home page. Extracted from the frozen vendor port
+   (src/styles/vendor/sonder-embeds.css) in css-repair/01-home.
+
+   Only rules that can only match Home markup are here: the ethos photo spread,
+   the values wheel, the artist spread / tarot artist tiles, and the tarot
+   teaser. Shared component rules (styles hover list, Art of Love, FAQ, work
+   showcase, nav/footer/CTA) deliberately stay in vendor until those components
+   get their own branch.
+
+   Imported as @import './pages/home.css' layer(pages) from index.css, so it
+   wins over vendor but stays below overrides.
+
+   All selectors are scoped below .page-home; the root class is added in
+   HomePage.tsx.
+
+   !important carried over verbatim from the vendor port (not added here):
+     - .artist_tile { background-color: transparent } — beats the CMS inline
+       background colour that Webflow binds to each tile.
+     - the prefers-reduced-motion block — disables the card/tile transitions.
+
+   Hard-coded values that already have an exact token are expressed with the
+   token (ease curves, radii, forest greens, white, artist-card shadows). Values
+   with no exact token (#1B3326, #0b120e, #9e5663, the cqw font steps) are kept
+   literal so the rendered result stays identical.
+   ========================================================================== */
+
+/* Values wheel custom-property plumbing (was unlayered/generic in vendor).
+   Scoped to Home so the registrations and theme values cannot leak. */
+@property --ink { syntax: '<number>'; inherits: true;  initial-value: 0; }
+@property --u   { syntax: '<number>'; inherits: false; initial-value: 0; }
+
+.page-home [data-section="values"] { --values-ink-on: #00200E; --values-ink-off: #224330; }
+
+@media (min-width: 992px) {
+  .page-home .intro-images .intro_img { width: 19vw; max-width: 17.125rem; }
+  .page-home .intro_img.is-1 { top: 10.5%;  left: 6.5%; }
+  .page-home .intro_img.is-2 { top: 8.5%;   right: 4.5%; }
+  .page-home .intro_img.is-3 { bottom: 21%; left: 4.5%; }
+  .page-home .intro_img.is-4 { bottom: 12%; right: 4.5%; }
+  .page-home .u-section:has(> .u-background-slot > .intro-images) {
+      padding-top: min(var(--_spacing---section-space--large), calc((100svh - var(--nav--height)) * 0.1289 + var(--site--margin-small) - 2.516vw));
+      padding-bottom: min(var(--_spacing---section-space--large), calc((100svh - var(--nav--height)) * 0.1289 + var(--site--margin-small) - 2.516vw));
+    }
+}
+.page-home .intro-images .intro_img::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #1B3326;
+  opacity: .33;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+.page-home .values_ch{
+  display:inline-block;
+  --cf: clamp(0, calc((var(--ink) - 0.45 * var(--u)) / 0.55), 1);
+  opacity: calc(0.15 + 0.85 * var(--cf));
+  color: color-mix(in oklab, var(--values-ink-off), var(--values-ink-on) calc(var(--cf) * 100%));
+}
+.page-home [data-values-picker] .values_image,
+.page-home [data-values-picker] .values_statement{ visibility:hidden; }
+@media (orientation:landscape) and (max-height:500px) {
+  .page-home .values_image{ width:min(16vw,17svh); }
+  .page-home .values_image.is-top-left,
+  .page-home .values_image.is-top-right{ top:calc(4.625rem + 2svh); }
+}
+.page-home .stacking-cards__item::after{content:"";position:absolute;inset:0;border-radius:inherit;background:#0b120e;opacity:var(--card-dim,0);pointer-events:none;z-index:5}
+.page-home .stacking-cards__item .artist_card_name{font-size:min(var(--_typography---font-size--display1),15vw);overflow-clip-margin:.12em}
+.page-home section:has(.stacking-cards__list) .marquee-advanced .u-heading{font-style:italic;color:#9e5663;line-height:.8;letter-spacing:-.03em}
+.page-home .stacking-cards__item .u-layout-wrapper{width:100%}
+.page-home .stacking-cards__item .u-layout{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.page-home .stacking-cards__item .u-layout-wrapper p.u-text{font-family:Ppneuemontreal,sans-serif;font-weight:600;font-size:var(--_typography---font-size--label-main);line-height:1;text-transform:uppercase;margin:0}
+.page-home .stacking-cards__item .collection-list{flex-wrap:wrap;justify-content:center;gap:.5rem 1rem}
+.page-home .stacking-cards__item .collection-item{gap:1rem}
+.page-home .stacking-cards__item .collection-item p.u-text{text-transform:none;font-style:italic;font-weight:700;font-size:var(--_typography---font-size--h5);line-height:1}
+.page-home .stacking-cards__item .collection-item .u-circle{width:4px;background:currentColor}
+.page-home .stacking-cards__item .collection-item:last-child .u-circle{display:none}
+.page-home .stacking-cards__item .artist_card_text>.u-text{max-width:none}
+.page-home .stacking-cards__item .artist_card_text>.u-text:first-child{width:min(21.75rem,calc((100% - max(100svh,40rem)*.48596)/2 - 2rem));font-size:var(--_typography---font-size--text-large);line-height:1.2}
+.page-home .stacking-cards__item .artist_card_text>.u-text:last-child{width:min(24.875rem,calc((100% - max(100svh,40rem)*.48596)/2 - 2rem));text-align:right;font-family:Menobanner,serif;font-weight:700;font-size:min(var(--_typography---font-size--h4),2.25vw);line-height:1.2}
+.page-home .stacking-cards__item .artist_card_text p{margin:0;max-width:none;font:inherit;letter-spacing:inherit}
+.page-home .artist_quote_hang{margin-left:-.42em}
+@media (max-width:991px) {
+  .page-home .stacking-cards__item .stacking-cards__item-img{margin-top:calc(min(var(--_typography---font-size--display1),15vw)*-.45)}
+  .page-home .stacking-cards__item .artist_card_text{margin-inline:calc(var(--site--margin)*-1);background:color-mix(in srgb,#0b120e 18%,transparent)}
+  .page-home .stacking-cards__item .artist_card_text>.u-text:first-child,
+  .page-home .stacking-cards__item .artist_card_text>.u-text:last-child{width:auto;max-width:34rem}
+  .page-home .stacking-cards__item .artist_card_text>.u-text:last-child{font-size:var(--_typography---font-size--h4)}
+  .page-home .artist_quote_hang{margin-left:0}
+}
+@media (max-width:767px) {
+  .page-home .stacking-cards__item .artist_card_text>.u-text:last-child{text-align:left}
+}
+.page-home .artist_list_item{rotate:var(--r,var(--r0,0deg));translate:var(--x,0) var(--y,var(--y0,0))}
+.page-home .artist_tile .tarot_card{position:relative;container-type:inline-size;clip-path:inset(0 round 1rem)}
+.page-home .artist_tile .tile_stroke{position:absolute;inset:0;z-index:0;display:block;width:100%;height:100%;pointer-events:none;color:var(--artist-c,var(--color-forest-700));--ai-len:0;--ai-w:0px;stroke-dasharray:var(--ai-len) 100;transition:--ai-len .9s var(--ease-ink),--ai-w .9s linear}
+.page-home .artist_tile .tile_stroke path{stroke-width:var(--ai-w)}
+.page-home .artist_tile.is-inked .tile_stroke{--ai-len:100;--ai-w:760px;transition-duration:1.8s,1.4s}
+.page-home .artist_tile .tarot_card_inner{position:relative;z-index:1;flex-direction:column;transition:border-color 620ms var(--ease-ink),color 620ms var(--ease-ink)}
+.page-home .artist_tile .tarot_card_inner::after{content:"";position:absolute;inset:.25rem;border:1px solid rgb(53 83 66/.28);border-radius:.125rem;pointer-events:none;transition:border-color 620ms var(--ease-ink)}
+.page-home .artist_tile .tarot_card_inner::before{content:attr(data-num);position:absolute;top:.85rem;left:.9rem;font-family:Menobanner,serif;font-style:italic;font-weight:700;font-size:1.125rem;line-height:1}
+.page-home .artist_tile .testimonial_title::before{content:"Tattoo Artist";position:absolute;top:.95rem;right:.9rem;font-family:Ppneuemontreal,sans-serif;font-weight:600;font-size:.6875rem;line-height:1;letter-spacing:.09em;text-transform:uppercase;opacity:.75}
+.page-home .artist_tile .tarot_card_img{position:relative;width:100%;height:auto;aspect-ratio:auto;flex:1 1 0;min-height:0;margin-top:2rem;overflow:clip}
+.page-home .artist_tile .tarot_card_img::before{content:"";position:absolute;left:8.5%;top:5%;width:83%;aspect-ratio:2480/3508;background:no-repeat 50% 0/contain;opacity:.26;pointer-events:none;transition:opacity 620ms var(--ease-ink),filter 620ms var(--ease-ink),scale 1100ms var(--ease-sonder)}
+.page-home .artist_list.is-near .artist_tile .tarot_card_img::before{background-image:url(/assets/images/6ae60b5402ce7994f1df89bc_artist-tile-ornament-alex-440.avif)}
+.page-home .artist_list.is-near .artist_list_item:nth-child(even) .artist_tile .tarot_card_img::before{background-image:url(/assets/images/6ae60b5402ce7994f1df89d2_artist-tile-ornament-nick-440.avif)}
+.page-home .artist_tile.is-noimg .u-image-wrapper{display:none}
+.page-home .artist_tile .tarot_card_img .u-image-wrapper{position:absolute;left:0;right:0;bottom:0;height:94%;aspect-ratio:auto}
+.page-home .artist_tile .tarot_card_img .u-image{object-fit:contain;object-position:50% 100%;transform:scaleX(-1);filter:url(#sonder-plate)}
+.page-home .artist_tile .u-image-wrapper::before,
+.page-home .artist_tile .u-image-wrapper::after{content:"";position:absolute;inset:0;transform:scaleX(-1);pointer-events:none}
+.page-home .artist_tile .u-image-wrapper::before{z-index:1;background:repeating-linear-gradient(0deg,rgb(230 233 231/.28) 0 1px,transparent 1px 3px);-webkit-mask:var(--src) no-repeat 50% 100%/contain;mask:var(--src) no-repeat 50% 100%/contain;transition:opacity 620ms var(--ease-ink)}
+.page-home .artist_tile .u-image-wrapper::after{z-index:2;background:var(--src) no-repeat 50% 100%/contain;clip-path:inset(100% 0 0 0);transition:clip-path 520ms var(--ease-exit)}
+.page-home .artist_tile .testimonial_title{display:grid;grid-template:"name" auto "meta" auto/minmax(0,1fr);justify-content:stretch;justify-items:center;row-gap:.4rem;padding-block:1rem 1.1rem;transition:border-color 620ms var(--ease-ink)}
+.page-home .artist_tile .testimonial_title .u-text{grid-area:name;justify-self:stretch;justify-content:center;text-align:center;font-size:clamp(1.5rem,10.5cqi,2.75rem);line-height:1;letter-spacing:-.03em;white-space:nowrap;color:inherit}
+.page-home .artist_tile .tarot_card_meta{grid-area:meta;color:inherit;opacity:.8;transition:opacity 620ms var(--ease-ink),translate 620ms var(--ease-ink)}
+.page-home .artist_tile .testimonial_title::after{content:"View portfolio";grid-area:meta;display:block;height:1.171875rem;font-family:Ppneuemontreal,sans-serif;font-weight:600;font-size:.75rem;line-height:1.171875rem;letter-spacing:.09em;text-transform:uppercase;opacity:0;translate:0 .4rem;transition:opacity 620ms var(--ease-ink),translate 620ms var(--ease-ink)}
+.page-home .artist_tile.is-inked .u-image-wrapper::after{clip-path:inset(0 0 0 0)}
+.page-home .artist_tile.is-inked .u-image-wrapper::before{opacity:0}
+.page-home .artist_tile.is-inked .tarot_card_img::before{filter:invert(1) brightness(1.6);opacity:.22;scale:1.04}
+.page-home .artist_tile.is-inked .tarot_card_inner{color:var(--color-white);border-color:rgb(255 255 255/.55)}
+.page-home .artist_tile.is-inked .tarot_card_inner::after{border-color:rgb(255 255 255/.25)}
+.page-home .artist_tile.is-inked .testimonial_title{border-top-color:rgb(255 255 255/.55)}
+.page-home .artist_tile.is-inked .testimonial_title::after{opacity:1;translate:0 0}
+.page-home .artist_tile.is-inked .tarot_card_meta{opacity:0;translate:0 -.4rem}
+.page-home .artist_tile{background-color:transparent!important}
+.page-home .artist_tile.is-inked{box-shadow:var(--shadow-artist-card-inked)}
+.page-home .artist_tile .tarot_card_inner{transition:border-color .2s linear .1s}
+.page-home .artist_tile .tarot_card_inner::after{transition:border-color .2s linear .1s}
+.page-home .artist_tile .tarot_card_inner::before{color:var(--color-forest-700);transition:color .08s linear .06s}
+.page-home .artist_tile .testimonial_title::before{color:var(--color-forest-700);transition:color .08s linear .1s}
+.page-home .artist_tile .testimonial_title{transition:border-color .14s linear .4s}
+.page-home .artist_tile .testimonial_title .u-text{color:var(--color-forest-700);transition:color .14s linear .4s}
+.page-home .artist_tile .tarot_card_meta{color:var(--color-forest-700);transition:color .14s linear .4s,opacity .3s linear .46s,translate .45s var(--ease-ink) .46s}
+.page-home .artist_tile .testimonial_title::after{color:var(--color-white);transition:opacity .18s linear,translate .3s linear}
+.page-home .artist_tile .u-image-wrapper::after{transition:clip-path .36s var(--ease-exit) .04s}
+.page-home .artist_tile .tarot_card_img::before{transition:opacity .28s linear .1s,filter .28s linear .1s,scale .9s var(--ease-sonder)}
+.page-home .artist_tile.is-inked .tarot_card_inner{transition:border-color .3s linear .32s}
+.page-home .artist_tile.is-inked .tarot_card_inner::after{transition:border-color .3s linear .32s}
+.page-home .artist_tile.is-inked .tarot_card_inner::before{color:var(--color-white);transition:color .14s linear .64s}
+.page-home .artist_tile.is-inked .testimonial_title::before{color:var(--color-white);transition:color .12s linear .44s}
+.page-home .artist_tile.is-inked .testimonial_title{transition:border-color .2s linear .12s}
+.page-home .artist_tile.is-inked .testimonial_title .u-text{color:var(--color-white);transition:color .12s linear .06s}
+.page-home .artist_tile.is-inked .tarot_card_meta{color:var(--color-white);transition:color .12s linear .06s,opacity .2s linear .1s,translate .4s var(--ease-ink) .1s}
+.page-home .artist_tile.is-inked .testimonial_title::after{transition:opacity .35s linear .24s,translate .55s var(--ease-ink) .24s}
+.page-home .artist_tile.is-inked .u-image-wrapper::after{transition:clip-path .55s var(--ease-ink) .18s}
+.page-home .artist_tile.is-inked .tarot_card_img::before{transition:opacity .3s linear .22s,filter .3s linear .22s,scale 1.1s var(--ease-sonder) .1s}
+.page-home .artist_tile:focus-visible{outline:2px solid var(--color-forest-500);outline-offset:4px;border-radius:var(--radius-lg)}
+@media (min-width:992px) {
+  .page-home .artist_list_item{transition:rotate 900ms var(--ease-sonder),translate 900ms var(--ease-sonder)}
+  .page-home .artist_list_item:has(.is-inked){--r:0deg;--y:-1.5rem;z-index:5}
+  .page-home .artist_list_item:has(~ .artist_list_item .is-inked){--x:-3.5rem}
+  .page-home .artist_list_item:has(.is-inked) ~ .artist_list_item{--x:3.5rem}
+  .page-home .artist_list_item:not(:has(.is-inked)) .artist_tile{box-shadow:var(--shadow-artist-card)}
+  .page-home .artist_tile{position:relative}
+  .page-home .artist_tile.is-inked::after{content:"";position:absolute;inset:-1rem -1rem -2.75rem}
+}
+@media (max-width:991px) {
+  .page-home .artist_list_item:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - .375rem)}
+  .page-home .artist_tile .tarot_card_inner::before{top:.6rem;left:.65rem;font-size:clamp(1rem,6cqi,1.125rem)}
+  .page-home .artist_tile .testimonial_title::before{top:.7rem;right:.65rem;font-size:clamp(.5625rem,3.6cqi,.6875rem)}
+  .page-home .artist_tile .tarot_card_img{margin-top:1.6rem}
+  .page-home .artist_tile .testimonial_title{padding-block:.6rem .7rem;row-gap:.25rem}
+  .page-home .artist_tile .testimonial_title .u-text{font-size:12cqi}
+  .page-home .artist_tile .tarot_card_meta{font-size:6.5cqi}
+  .page-home .artist_tile .testimonial_title::after{font-size:.625rem}
+}
+.page-home .artist_tile{border-radius:var(--radius-lg);transition:box-shadow 620ms var(--ease-ink)}
+.page-home .artist_tile .card_overlay_wrap{border-radius:inherit}
+.page-home .artist_list.is-deal:not(.is-dealt) .artist_list_item{rotate:calc(var(--i,0)*1.5deg - 2deg);translate:var(--dx,0px) 5rem;opacity:0;transition:none}
+.page-home .artist_list.is-deal.is-dealt .artist_list_item{transition:rotate 1100ms var(--ease-sonder) calc(var(--i,0)*90ms),translate 1100ms var(--ease-sonder) calc(var(--i,0)*90ms),opacity 300ms linear calc(var(--i,0)*90ms)}
+@media (prefers-reduced-motion:reduce) {
+  .page-home .artist_list_item,
+  .page-home .artist_tile .tarot_card_img::before,
+  .page-home .artist_tile .testimonial_title::after,
+  .page-home .artist_tile .tarot_card_meta{transition:none!important}
+  .page-home .artist_tile .tile_stroke{transition:none!important}
+  .page-home .artist_tile .tarot_card_inner,
+  .page-home .artist_tile .tarot_card_inner::before,
+  .page-home .artist_tile .tarot_card_inner::after,
+  .page-home .artist_tile .testimonial_title,
+  .page-home .artist_tile .testimonial_title::before,
+  .page-home .artist_tile .testimonial_title .u-text{transition-delay:0s!important}
+  .page-home .artist_tile .u-image-wrapper::after{clip-path:none!important;opacity:0;transition:opacity 300ms linear!important}
+  .page-home .artist_tile.is-inked .u-image-wrapper::after{opacity:1}
+  .page-home .artist_tile.is-inked .tarot_card_img::before{scale:none}
+}
+.page-home .stacking-cards__item[style*="b85568" i]{color:var(--color-white)}
+.page-home .stacking-cards__item[style*="b85568" i] .artist_card_name .u-color-faded{color:rgb(255 255 255/.75)}
+.page-home .teaser-tarot_side .tarot_card{height:100%}
+.page-home .teaser-tarot_side .tarot_card_inner{min-height:0}
+.page-home .teaser-tarot_side .tarot_card_img{flex:1;min-height:0;height:auto;aspect-ratio:auto;width:84%;padding:8% 0}
+.page-home .teaser-tarot_side .tarot_card_img img{width:100%;height:100%;object-fit:contain;display:block}
+.page-home .teaser-tarot_side .testimonial_title{padding:5cqw 4cqw}
+.page-home .teaser-tarot_side .testimonial_title p{--_text-style---font-size:8.5cqw;font-size:8.5cqw;margin:0;white-space:nowrap}
+.page-home .teaser-tarot_side>div{border-radius:inherit}
+.page-home .teaser-tarot_side .tarot-back_wrap,
+.page-home .teaser-tarot_side .tarot_card{border-radius:inherit}
+.page-home .teaser-tarot_pin.is-fit{grid-template-rows:auto auto auto;align-content:center;row-gap:clamp(1rem,3svh,2.25rem)}
+.page-home .teaser-tarot_pin.is-static{position:relative}
+.page-home .teaser-tarot_wrap.is-static{height:auto}
+.page-home .teaser-tarot_turn.is-live{cursor:pointer}
+.page-home .teaser-tarot_turn.is-live:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:var(--radius--main,1rem)}
+@media (hover:hover) {
+  .page-home .teaser-tarot_turn.is-live:hover{translate:0 -8%}
+}
+@media (max-width:767px) {
+  .page-home .teaser-tarot_side .tarot_card{padding:.3rem}
+  .page-home .teaser-tarot_side .testimonial_title p{--_text-style---font-size:9.5cqw;font-size:9.5cqw}
+}
+@media (max-height:500px) and (orientation:landscape) {
+  .page-home .teaser-tarot_pin{padding-top:4.75rem;padding-bottom:5.5rem}
+  .page-home .teaser-tarot_line{font-size:min(8vw,15svh)}
+}

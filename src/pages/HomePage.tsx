@@ -20,7 +20,7 @@ export const HomePage: React.FC = () => {
   }, []);
 
   return (
-    <div ref={scopeRef} className="u-display-contents">
+    <div ref={scopeRef} className="u-display-contents page-home">
       {/* §1 Preloader + Hero Ink-Bloom Trail */}
       <PreloaderAndHero />
 
